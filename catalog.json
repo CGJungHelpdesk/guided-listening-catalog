@@ -362,6 +362,7 @@
           "title": "Romans without a steam engine"
         }
       ],
+      "openingSource": "CW 15 ¶ 127",
       "quoteRefs": [
         {
           "at": 197.54,
@@ -387,8 +388,7 @@
             "psyche"
           ]
         }
-      ],
-      "openingSource": "CW 15 ¶ 127"
+      ]
     },
     "003": {
       "territory": "psyche",
@@ -463,6 +463,7 @@
           "title": "Schizophrenia and the shattered psyche"
         }
       ],
+      "openingSource": "CW 17 ¶ 207",
       "quoteRefs": [
         {
           "at": 1254.74,
@@ -486,8 +487,7 @@
             "archetype"
           ]
         }
-      ],
-      "openingSource": "CW 17 ¶ 207"
+      ]
     },
     "004": {
       "territory": "jung",
@@ -633,6 +633,7 @@
           "title": "Dreaming of flight, building bombers"
         }
       ],
+      "openingSource": "CW 9i ¶ 518",
       "quoteRefs": [
         {
           "at": 1683.24,
@@ -656,8 +657,7 @@
             "consciousness"
           ]
         }
-      ],
-      "openingSource": "CW 9i ¶ 518"
+      ]
     },
     "006": {
       "territory": "psyche",
@@ -809,6 +809,7 @@
           "title": "Horoscopes and the four-part mandala"
         }
       ],
+      "openingSource": "CW 7 ¶ 355",
       "quoteRefs": [
         {
           "at": 780.28,
@@ -823,8 +824,7 @@
             "intuition"
           ]
         }
-      ],
-      "openingSource": "CW 7 ¶ 355"
+      ]
     },
     "008": {
       "territory": "everyday",
@@ -895,6 +895,7 @@
           "title": "Inheriting the family spirit"
         }
       ],
+      "openingSource": "CW 5 ¶ 461",
       "quoteRefs": [
         {
           "at": 2625.58,
@@ -907,8 +908,7 @@
             "archetype"
           ]
         }
-      ],
-      "openingSource": "CW 5 ¶ 461"
+      ]
     },
     "009": {
       "territory": "numinous",
@@ -1049,6 +1049,7 @@
           "title": "Aion and Jesus as a fish"
         }
       ],
+      "openingSource": "Children's Dreams",
       "quoteRefs": [
         {
           "at": 1614.63,
@@ -1069,8 +1070,7 @@
             "synchronicity"
           ]
         }
-      ],
-      "openingSource": "Children's Dreams"
+      ]
     },
     "011": {
       "territory": "numinous",
@@ -1151,6 +1151,7 @@
           "title": "Big dreams and borrowed dreams"
         }
       ],
+      "openingSource": "CW 12 ¶ 247",
       "quoteRefs": [
         {
           "at": 159.32,
@@ -1175,8 +1176,7 @@
             "unconscious"
           ]
         }
-      ],
-      "openingSource": "CW 12 ¶ 247"
+      ]
     },
     "012": {
       "territory": "psyche",
@@ -1246,6 +1246,7 @@
           "title": "Pulling colours out of brown"
         }
       ],
+      "openingSource": "CW 6 ¶ 621",
       "quoteRefs": [
         {
           "at": 647.14,
@@ -1289,8 +1290,7 @@
             "typology"
           ]
         }
-      ],
-      "openingSource": "CW 6 ¶ 621"
+      ]
     },
     "013": {
       "territory": "numinous",
@@ -1441,6 +1441,7 @@
           "title": "Why the West kills dragons"
         }
       ],
+      "openingSource": "CW 5 ¶ 343",
       "quoteRefs": [
         {
           "at": 903.19,
@@ -1454,8 +1455,7 @@
             "unconscious"
           ]
         }
-      ],
-      "openingSource": "CW 5 ¶ 343"
+      ]
     },
     "015": {
       "territory": "shadow",
@@ -1526,6 +1526,7 @@
           "title": "Fight Club and the sacrifice"
         }
       ],
+      "openingSource": "Analytical Psychology, p. 154",
       "quoteRefs": [
         {
           "at": 129.9,
@@ -1563,8 +1564,7 @@
             "alchemy-opus"
           ]
         }
-      ],
-      "openingSource": "Analytical Psychology, p. 154"
+      ]
     },
     "016": {
       "territory": "shadow",
@@ -1631,6 +1631,7 @@
           "title": "Stepping back with modest doubt"
         }
       ],
+      "openingSource": "Dream Interpretation Ancient & Modern, p. 179",
       "quoteRefs": [
         {
           "at": 451.37,
@@ -1694,8 +1695,7 @@
             "consciousness"
           ]
         }
-      ],
-      "openingSource": "Dream Interpretation Ancient & Modern, p. 179"
+      ]
     },
     "017": {
       "territory": "shadow",
@@ -1766,6 +1766,7 @@
           "title": "Darth Vader in the cave"
         }
       ],
+      "openingSource": "CW 9ii ¶ 402",
       "quoteRefs": [
         {
           "at": 425.47,
@@ -1837,8 +1838,7 @@
             "personal-unconscious"
           ]
         }
-      ],
-      "openingSource": "CW 9ii ¶ 402"
+      ]
     },
     "018": {
       "territory": "shadow",
@@ -2071,6 +2071,7 @@
           "title": "Freud as Jung saw him"
         }
       ],
+      "openingSource": "CW 15 ¶ 54",
       "quoteRefs": [
         {
           "at": 666.46,
@@ -2092,8 +2093,7 @@
             "inferior-function"
           ]
         }
-      ],
-      "openingSource": "CW 15 ¶ 54"
+      ]
     },
     "021": {
       "territory": "jung",
@@ -2248,6 +2248,7 @@
           "title": "Tyler, Wotan and society"
         }
       ],
+      "openingSource": "CW 6 ¶ 910",
       "quoteRefs": [
         {
           "at": 2732.37,
@@ -2260,8 +2261,7 @@
             "individuation"
           ]
         }
-      ],
-      "openingSource": "CW 6 ¶ 910"
+      ]
     },
     "023": {
       "territory": "jung",
@@ -2335,6 +2335,7 @@
           "title": "Asked whether God is real"
         }
       ],
+      "openingSource": "CW 12 ¶ 332",
       "quoteRefs": [
         {
           "at": 1277.12,
@@ -2347,8 +2348,7 @@
             "archetype"
           ]
         }
-      ],
-      "openingSource": "CW 12 ¶ 332"
+      ]
     },
     "024": {
       "territory": "shadow",
@@ -2414,6 +2414,7 @@
           "title": "Ideas have people"
         }
       ],
+      "openingSource": "CW 17 ¶ 302",
       "quoteRefs": [
         {
           "at": 511.74,
@@ -2434,8 +2435,7 @@
           "book": "The Practice of Psychotherapy",
           "text": "Since it is notorious that a hundred intelligent heads massed together make one big fathead …"
         }
-      ],
-      "openingSource": "CW 17 ¶ 302"
+      ]
     },
     "025": {
       "territory": "movies",
@@ -2579,6 +2579,7 @@
           "title": "Teaching patients psychology"
         }
       ],
+      "openingSource": "CW 9i ¶ 184",
       "quoteRefs": [
         {
           "at": 1077.87,
@@ -2696,8 +2697,7 @@
           "book": "Princeton University Press, 1984",
           "text": "a man is never represented by himself alone. A man is only something in relation to other individuals."
         }
-      ],
-      "openingSource": "CW 9i ¶ 184"
+      ]
     },
     "027": {
       "territory": "movies",
@@ -3017,6 +3017,7 @@
           "title": "Christianity and the missing fourth"
         }
       ],
+      "openingSource": "Psychology of Yoga and Meditation, p. 120",
       "quoteRefs": [
         {
           "at": 237.63,
@@ -3151,8 +3152,7 @@
           "book": "Princeton University Press, 1997",
           "text": "the French peasants in the thirteenth century worshipped the devil: there was a prolonged period of black plague …"
         }
-      ],
-      "openingSource": "Psychology of Yoga and Meditation, p. 120"
+      ]
     },
     "031": {
       "territory": "everyday",
@@ -3227,6 +3227,7 @@
           "title": "The cult of nudity"
         }
       ],
+      "openingSource": "Dream Analysis, p. 288",
       "quoteRefs": [
         {
           "at": 531.07,
@@ -3325,8 +3326,7 @@
           "book": "Princeton University Press, 1997",
           "text": "Nowadays we begin to admire the body again, and we are no longer afraid of admiring the beauty of the high mountains and the sea …"
         }
-      ],
-      "openingSource": "Dream Analysis, p. 288"
+      ]
     },
     "032": {
       "territory": "shadow",
@@ -3407,6 +3407,7 @@
           "title": "Dream children and their age"
         }
       ],
+      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 562",
       "quoteRefs": [
         {
           "at": 146.24,
@@ -3480,8 +3481,7 @@
             "anima"
           ]
         }
-      ],
-      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 562"
+      ]
     },
     "033": {
       "territory": "psyche",
@@ -3623,6 +3623,7 @@
           "title": "The association experiment"
         }
       ],
+      "openingSource": "Analytical Psychology, p. 8",
       "quoteRefs": [
         {
           "at": 250.64,
@@ -3661,8 +3662,7 @@
             "individuation"
           ]
         }
-      ],
-      "openingSource": "Analytical Psychology, p. 8"
+      ]
     },
     "035": {
       "territory": "everyday",
@@ -3743,6 +3743,7 @@
           "title": "Getting lost in the mountains"
         }
       ],
+      "openingSource": "Dream Symbols of the Individuation Process, p. 216",
       "quoteRefs": [
         {
           "at": 617.6,
@@ -3905,8 +3906,7 @@
             "consciousness"
           ]
         }
-      ],
-      "openingSource": "Dream Symbols of the Individuation Process, p. 216"
+      ]
     },
     "036": {
       "territory": "everyday",
@@ -3983,6 +3983,7 @@
           "title": "Becoming a child again"
         }
       ],
+      "openingSource": "CW 17 ¶ 250",
       "quoteRefs": [
         {
           "at": 753.35,
@@ -4020,8 +4021,7 @@
             "individuation"
           ]
         }
-      ],
-      "openingSource": "CW 17 ¶ 250"
+      ]
     },
     "037": {
       "territory": "psyche",
@@ -4092,6 +4092,8 @@
           "title": "Dreams, the experiment inside out"
         }
       ],
+      "openingSource": "CW 2 ¶ 893",
+      "openingInOtherWords": true,
       "quoteRefs": [
         {
           "at": 1843.81,
@@ -4106,9 +4108,7 @@
             "complex"
           ]
         }
-      ],
-      "openingSource": "CW 2 ¶ 893",
-      "openingInOtherWords": true
+      ]
     },
     "038": {
       "territory": "everyday",
@@ -4179,6 +4179,7 @@
           "title": "Secrets and individuation"
         }
       ],
+      "openingSource": "CW 16 ¶ 124",
       "quoteRefs": [
         {
           "at": 56.97,
@@ -4277,8 +4278,7 @@
             "differentiation"
           ]
         }
-      ],
-      "openingSource": "CW 16 ¶ 124"
+      ]
     },
     "039": {
       "territory": "shadow",
@@ -4345,6 +4345,7 @@
           "title": "Mercurius and curiosity"
         }
       ],
+      "openingSource": "CW 13 ¶ 481",
       "quoteRefs": [
         {
           "at": 108.97,
@@ -4383,8 +4384,7 @@
             "repression"
           ]
         }
-      ],
-      "openingSource": "CW 13 ¶ 481"
+      ]
     },
     "040": {
       "territory": "numinous",
@@ -4455,6 +4455,7 @@
           "title": "Into the age of Aquarius"
         }
       ],
+      "openingSource": "Memories, Dreams, Reflections, p. 91",
       "quoteRefs": [
         {
           "at": 403.33,
@@ -4533,8 +4534,7 @@
             "alchemy-opus"
           ]
         }
-      ],
-      "openingSource": "Memories, Dreams, Reflections, p. 91"
+      ]
     },
     "041": {
       "territory": "psyche",
@@ -4600,6 +4600,8 @@
           "title": "Just another cave"
         }
       ],
+      "openingSource": "CW 11 ¶ 530",
+      "openingInOtherWords": true,
       "quoteRefs": [
         {
           "at": 1599.6,
@@ -4612,9 +4614,7 @@
             "consciousness"
           ]
         }
-      ],
-      "openingSource": "CW 11 ¶ 530",
-      "openingInOtherWords": true
+      ]
     },
     "042": {
       "territory": "numinous",
@@ -4691,6 +4691,7 @@
         "at": 635.27,
         "length": 19.77
       },
+      "openingSource": "On Dreams and the East, p. 215",
       "quoteRefs": [
         {
           "at": 181.99,
@@ -4764,8 +4765,7 @@
             "dream"
           ]
         }
-      ],
-      "openingSource": "On Dreams and the East, p. 215"
+      ]
     },
     "043": {
       "territory": "movies",
@@ -4844,6 +4844,7 @@
         "at": 677.84,
         "length": 19.77
       },
+      "openingSource": "Dream Symbols of the Individuation Process, p. 147",
       "quoteRefs": [
         {
           "at": 280.01,
@@ -4933,8 +4934,7 @@
             "unconscious"
           ]
         }
-      ],
-      "openingSource": "Dream Symbols of the Individuation Process, p. 147"
+      ]
     },
     "044": {
       "territory": "psyche",
@@ -5011,6 +5011,7 @@
         "at": 625.13,
         "length": 19.77
       },
+      "openingSource": "Children's Dreams",
       "quoteRefs": [
         {
           "at": 214.54,
@@ -5137,8 +5138,7 @@
             "unconscious"
           ]
         }
-      ],
-      "openingSource": "Children's Dreams"
+      ]
     },
     "045": {
       "territory": "movies",
@@ -5425,6 +5425,7 @@
         "at": 613.63,
         "length": 19.77
       },
+      "openingSource": "CW 13 ¶ 331",
       "quoteRefs": [
         {
           "at": 70.19,
@@ -5564,8 +5565,7 @@
             "individuation"
           ]
         }
-      ],
-      "openingSource": "CW 13 ¶ 331"
+      ]
     },
     "047": {
       "territory": "movies",
@@ -5644,6 +5644,7 @@
         "at": 647.53,
         "length": 19.77
       },
+      "openingSource": "Children's Dreams",
       "quoteRefs": [
         {
           "at": 655.77,
@@ -5736,8 +5737,7 @@
             "shadow"
           ]
         }
-      ],
-      "openingSource": "Children's Dreams"
+      ]
     },
     "048": {
       "territory": "numinous",
@@ -5816,6 +5816,7 @@
         "at": 640.38,
         "length": 19.77
       },
+      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 1171",
       "quoteRefs": [
         {
           "at": 362.73,
@@ -5946,8 +5947,7 @@
           "book": "Princeton University Press, 1974",
           "text": "There are strange and wondrous things in these lands of darkness. … I shall return laden with rich booty for our knowledge of the human psyche."
         }
-      ],
-      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 1171"
+      ]
     },
     "049": {
       "territory": "numinous",
@@ -6030,6 +6030,8 @@
         "at": 599.55,
         "length": 19.77
       },
+      "openingSource": "Letters, Vol. 2, p. 308",
+      "openingInOtherWords": true,
       "quoteRefs": [
         {
           "at": 1131.3,
@@ -6086,9 +6088,7 @@
             "archetype"
           ]
         }
-      ],
-      "openingSource": "Letters, Vol. 2, p. 308",
-      "openingInOtherWords": true
+      ]
     },
     "050": {
       "territory": "numinous",
@@ -6169,6 +6169,7 @@
         "at": 627.33,
         "length": 19.77
       },
+      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 398",
       "quoteRefs": [
         {
           "at": 427.81,
@@ -6265,8 +6266,7 @@
             "individuation"
           ]
         }
-      ],
-      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 398"
+      ]
     },
     "051": {
       "territory": "everyday",
@@ -6349,6 +6349,7 @@
         "at": 620.14,
         "length": 19.77
       },
+      "openingSource": "Dream Analysis, p. 693",
       "quoteRefs": [
         {
           "at": 62.02,
@@ -6535,8 +6536,7 @@
           "book": "Routledge, 1990",
           "text": "… it is only the man who is really capable of being alone, and without bitterness, who attracts other people."
         }
-      ],
-      "openingSource": "Dream Analysis, p. 693"
+      ]
     },
     "052": {
       "territory": "numinous",
@@ -6611,6 +6611,8 @@
           "title": "A world without wonder"
         }
       ],
+      "openingSource": "C.G. Jung Speaking: Interviews and Encounters, p. 390",
+      "openingInOtherWords": true,
       "quoteRefs": [
         {
           "at": 206.04,
@@ -6624,9 +6626,7 @@
             "projection"
           ]
         }
-      ],
-      "openingSource": "C.G. Jung Speaking: Interviews and Encounters, p. 390",
-      "openingInOtherWords": true
+      ]
     },
     "053": {
       "territory": "shadow",
@@ -7445,6 +7445,7 @@
         "at": 587.99,
         "length": 19.77
       },
+      "openingSource": "Dream Analysis, p. 283",
       "quoteRefs": [
         {
           "at": 632.37,
@@ -7654,8 +7655,7 @@
             "possession"
           ]
         }
-      ],
-      "openingSource": "Dream Analysis, p. 283"
+      ]
     },
     "057": {
       "territory": "numinous",
@@ -7730,6 +7730,7 @@
         "at": 591.77,
         "length": 19.77
       },
+      "openingSource": "Zarathustra Seminar, p. 45",
       "quoteRefs": [
         {
           "at": 303.25,
@@ -7972,8 +7973,7 @@
             "mandala"
           ]
         }
-      ],
-      "openingSource": "Zarathustra Seminar, p. 45"
+      ]
     },
     "058": {
       "territory": "everyday",
@@ -8057,6 +8057,8 @@
         "at": 633.15,
         "length": 19.77
       },
+      "openingSource": "Letters, Vol. 1, p. 236",
+      "openingInOtherWords": true,
       "quoteRefs": [
         {
           "at": 59.46,
@@ -8254,9 +8256,7 @@
             "consciousness"
           ]
         }
-      ],
-      "openingSource": "Letters, Vol. 1, p. 236",
-      "openingInOtherWords": true
+      ]
     },
     "059": {
       "territory": "psyche",
@@ -8838,6 +8838,7 @@
         "at": 587.86,
         "length": 19.77
       },
+      "openingSource": "CW 7 ¶ 360",
       "quoteRefs": [
         {
           "at": 117.57,
@@ -8961,8 +8962,7 @@
             "coniunctio"
           ]
         }
-      ],
-      "openingSource": "CW 7 ¶ 360"
+      ]
     },
     "062": {
       "territory": "jung",
@@ -9307,6 +9307,7 @@
         "at": 635.71,
         "length": 19.77
       },
+      "openingSource": "CW 6 ¶ 860",
       "quoteRefs": [
         {
           "at": 1112.01,
@@ -9470,8 +9471,7 @@
             "projection"
           ]
         }
-      ],
-      "openingSource": "CW 6 ¶ 860"
+      ]
     },
     "064": {
       "territory": "psyche",
@@ -9559,6 +9559,7 @@
         "at": 624.422,
         "length": 19.77
       },
+      "openingSource": "CW 16 ¶ 65",
       "quoteRefs": [
         {
           "at": 284.8,
@@ -9739,6 +9740,19 @@
           ]
         },
         {
+          "at": 2451.07,
+          "end": 2492.8,
+          "kind": "reading",
+          "source": "Analytical Psychology, p. 142",
+          "book": "Princeton University Press, 2012",
+          "text": "… the shadow can be united with the ego and the individual becomes a mediator between two worlds.",
+          "concepts": [
+            "shadow",
+            "collective-unconscious",
+            "anima"
+          ]
+        },
+        {
           "at": 2540.3,
           "end": 2621.77,
           "kind": "reading",
@@ -9751,8 +9765,7 @@
             "self"
           ]
         }
-      ],
-      "openingSource": "CW 16 ¶ 65"
+      ]
     },
     "065": {
       "territory": "jung",
@@ -9845,6 +9858,7 @@
         "at": 720.55,
         "length": 19.77
       },
+      "openingSource": "CW 18 ¶ 1122",
       "quoteRefs": [
         {
           "at": 329.42,
@@ -9908,8 +9922,7 @@
             "unconscious"
           ]
         }
-      ],
-      "openingSource": "CW 18 ¶ 1122"
+      ]
     }
   },
   "featured": [
