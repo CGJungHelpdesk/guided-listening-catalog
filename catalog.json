@@ -28,7 +28,13 @@
         "033 - What Makes an Idea Jungian",
         "003 - Neurosis, Hysteria, Psychosis, Schizophrenia"
       ],
-      "about": "Jung's model of the mind, built from the ground up: how consciousness rises out of something far older, how complexes and associations shape what you perceive, and why the parts you neglect never stop working. By the end, the vocabulary the whole podcast speaks is yours: archetypes, complexes, the collective unconscious."
+      "about": "Jung's model of the mind, built from the ground up: how consciousness rises out of something far older, how complexes and associations shape what you perceive, and why the parts you neglect never stop working. By the end, the vocabulary the whole podcast speaks is yours: archetypes, complexes, the collective unconscious.",
+      "question": "Why do you do things you never decided to do? Thirteen evenings build Jung's answer from the ground up: a small consciousness, a far older unconscious, and the complexes that move between them.",
+      "ending": {
+        "episode": "044",
+        "at": 652.04,
+        "text": "The unconscious psyche is not only immensely old, it is also capable of growing into an equally remote future."
+      }
     },
     {
       "id": "types",
@@ -42,7 +48,13 @@
         "053 - Logos & Eros",
         "048 - On Irrationality"
       ],
-      "about": "Jung's map of how people differ: the two attitudes, the four functions, and the inferior one that trips you up at exactly the wrong moment. Intuition and the irrational get their due, and logos and eros show how the differences play out between people. Useful the day after you hear it."
+      "about": "Jung's map of how people differ: the two attitudes, the four functions, and the inferior one that trips you up at exactly the wrong moment. Intuition and the irrational get their due, and logos and eros show how the differences play out between people. Useful the day after you hear it.",
+      "question": "Why does the person next to you take the same evening so differently? Six evenings on Jung's two attitudes and four functions, and on the one function you never trained.",
+      "ending": {
+        "episode": "060",
+        "at": 2911.08,
+        "text": "If you want to find the fourth function, go where you are the most afraid. Follow your fear to find your destiny …"
+      }
     },
     {
       "id": "shadow-self",
@@ -60,7 +72,13 @@
         "018 - The Self & Mandala",
         "014 - Symbols & The Third"
       ],
-      "about": "The inner cast of characters: the shadow you'd rather not own, the persona you show the world, the other that speaks with your voice. This is the path Jung called individuation: the slow negotiation between everything you are, aimed at the Self that holds it together."
+      "about": "The inner cast of characters: the shadow you'd rather not own, the persona you show the world, the other that speaks with your voice. This is the path Jung called individuation: the slow negotiation between everything you are, aimed at the Self that holds it together.",
+      "question": "What did you leave out to become who you are? Ten evenings on the shadow, the mask and the other in you, and on the slow path Jung called individuation.",
+      "ending": {
+        "episode": "056",
+        "at": 2026.86,
+        "text": "Wholeness is not so much perfection as completeness."
+      }
     },
     {
       "id": "dreams-symbols",
@@ -80,7 +98,13 @@
         "057 - Dancing & Movement",
         "050 - Rebirth & Resurrection"
       ],
-      "about": "Where the unconscious speaks in its own language: dreams, symbols, alchemy, synchronicity. The strange territory Jung refused to abandon to superstition. Expect the mystical taken seriously and examined carefully, from active imagination to tarot and UFOs."
+      "about": "Where the unconscious speaks in its own language: dreams, symbols, alchemy, synchronicity. The strange territory Jung refused to abandon to superstition. Expect the mystical taken seriously and examined carefully, from active imagination to tarot and UFOs.",
+      "question": "What if a dream is neither random nor a riddle about you? Twelve evenings on dreams, fantasy, alchemy and synchronicity, taken seriously and examined carefully.",
+      "ending": {
+        "episode": "050",
+        "at": 1811.07,
+        "text": "We are like onions with many skins, and we have to peel ourselves again and again in order to get at the real core."
+      }
     },
     {
       "id": "movies",
@@ -96,7 +120,13 @@
         "047 - Movie Analysis: Scarface",
         "055 - Movie Analysis: The Matrix"
       ],
-      "about": "Jung at the cinema: eight films read through his ideas, from the shadow burning through Fight Club to the persona with nothing behind it in American Psycho. The lightest door into the concepts: you already know these stories; now watch them confess their psychology."
+      "about": "Jung at the cinema: eight films read through his ideas, from the shadow burning through Fight Club to the persona with nothing behind it in American Psycho. The lightest door into the concepts: you already know these stories; now watch them confess their psychology.",
+      "question": "What is a film telling you that its plot is not? Eight films read through Jung, from Barbie's flat feet to the snakeskin coat in The Matrix.",
+      "ending": {
+        "episode": "045",
+        "at": 289.12,
+        "text": "The psychological rule says that when an inner situation is not made conscious, it happens outside, as fate."
+      }
     },
     {
       "id": "everyday",
@@ -113,7 +143,13 @@
         "058 - The Self-Help Jung",
         "026 - Analytical Psychology & Therapy"
       ],
-      "about": "Jung off the page and in a life: family and childhood, relationships, the body, nature, suffering, and what therapy and self-help can honestly promise. Where the theory has to prove it can help an actual Tuesday."
+      "about": "Jung off the page and in a life: family and childhood, relationships, the body, nature, suffering, and what therapy and self-help can honestly promise. Where the theory has to prove it can help an actual Tuesday.",
+      "question": "What does Jung have to say about an ordinary Tuesday? Nine evenings on parents and children, the partner, the body, nature, secrets and suffering, and on what therapy can honestly promise.",
+      "ending": {
+        "episode": "058",
+        "at": 3132.97,
+        "text": "Life that just happens in and for itself is not real life; it is real only when it is known."
+      }
     },
     {
       "id": "jung",
@@ -128,7 +164,13 @@
         "021 - The East & The West",
         "062 - The Patients of Jung"
       ],
-      "about": "Jung the man, not the model: which books to read and in what order, the break with Freud, the ways he is misread and the places where even his host disagrees with him, his view of East and West, and the patients whose stories carry his ideas. For when you want to know who was talking."
+      "about": "Jung the man, not the model: which books to read and in what order, the break with Freud, the ways he is misread and the places where even his host disagrees with him, his view of East and West, and the patients whose stories carry his ideas. For when you want to know who was talking.",
+      "question": "Who was talking? Seven evenings on Jung the man: the books and their order, the break with Freud, the patients, and the places where even his host disagrees with him.",
+      "ending": {
+        "episode": "023",
+        "at": 1277.12,
+        "text": "I never look for archetypes and don't try to find them; enough when they come all by themselves."
+      }
     }
   ],
   "unassigned": [
