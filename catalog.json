@@ -486,7 +486,8 @@
             "archetype"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 17 ¶ 207"
     },
     "004": {
       "territory": "jung",
@@ -655,7 +656,8 @@
             "consciousness"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 9i ¶ 518"
     },
     "006": {
       "territory": "psyche",
@@ -725,7 +727,8 @@
           "at": 2115.1,
           "title": "Looking longer at a church"
         }
-      ]
+      ],
+      "openingSource": "CW 16 ¶ 366"
     },
     "007": {
       "territory": "psyche",
@@ -820,7 +823,8 @@
             "intuition"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 7 ¶ 355"
     },
     "008": {
       "territory": "everyday",
@@ -903,7 +907,8 @@
             "archetype"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 5 ¶ 461"
     },
     "009": {
       "territory": "numinous",
@@ -973,7 +978,8 @@
           "at": 3044.6,
           "title": "A control group for Jung"
         }
-      ]
+      ],
+      "openingSource": "CW 12 ¶ 401"
     },
     "010": {
       "territory": "numinous",
@@ -1063,7 +1069,8 @@
             "synchronicity"
           ]
         }
-      ]
+      ],
+      "openingSource": "Children's Dreams"
     },
     "011": {
       "territory": "numinous",
@@ -1168,7 +1175,8 @@
             "unconscious"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 12 ¶ 247"
     },
     "012": {
       "territory": "psyche",
@@ -1351,7 +1359,8 @@
           "at": 2253.9,
           "title": "Prophets who see it coming"
         }
-      ]
+      ],
+      "openingSource": "Children's Dreams"
     },
     "014": {
       "territory": "numinous",
@@ -1445,7 +1454,8 @@
             "unconscious"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 5 ¶ 343"
     },
     "015": {
       "territory": "shadow",
@@ -1553,7 +1563,8 @@
             "alchemy-opus"
           ]
         }
-      ]
+      ],
+      "openingSource": "Analytical Psychology, p. 154"
     },
     "016": {
       "territory": "shadow",
@@ -1683,7 +1694,8 @@
             "consciousness"
           ]
         }
-      ]
+      ],
+      "openingSource": "Dream Interpretation Ancient & Modern, p. 179"
     },
     "017": {
       "territory": "shadow",
@@ -1825,7 +1837,8 @@
             "personal-unconscious"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 9ii ¶ 402"
     },
     "018": {
       "territory": "shadow",
@@ -1901,7 +1914,8 @@
           "at": 2334.5,
           "title": "The cross as a Western mandala"
         }
-      ]
+      ],
+      "openingSource": "Dream Interpretation Ancient & Modern, p. 100"
     },
     "019": {
       "territory": "movies",
@@ -1971,7 +1985,8 @@
           "at": 3297.4,
           "title": "Barbie and Oppenheimer"
         }
-      ]
+      ],
+      "openingSource": "CW 14 ¶ 222"
     },
     "020": {
       "territory": "jung",
@@ -2077,7 +2092,8 @@
             "inferior-function"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 15 ¶ 54"
     },
     "021": {
       "territory": "jung",
@@ -2150,7 +2166,8 @@
           "at": 3092.3,
           "title": "The Holy Grail dream"
         }
-      ]
+      ],
+      "openingSource": "Dream Symbols of the Individuation Process, p. 292"
     },
     "022": {
       "territory": "movies",
@@ -2243,7 +2260,8 @@
             "individuation"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 6 ¶ 910"
     },
     "023": {
       "territory": "jung",
@@ -2329,7 +2347,8 @@
             "archetype"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 12 ¶ 332"
     },
     "024": {
       "territory": "shadow",
@@ -2415,7 +2434,8 @@
           "book": "The Practice of Psychotherapy",
           "text": "Since it is notorious that a hundred intelligent heads massed together make one big fathead …"
         }
-      ]
+      ],
+      "openingSource": "CW 17 ¶ 302"
     },
     "025": {
       "territory": "movies",
@@ -2481,7 +2501,8 @@
           "at": 3138.9,
           "title": "Why the film works"
         }
-      ]
+      ],
+      "openingSource": "CW 5 ¶ 461"
     },
     "026": {
       "territory": "everyday",
@@ -2675,7 +2696,8 @@
           "book": "Princeton University Press, 1984",
           "text": "a man is never represented by himself alone. A man is only something in relation to other individuals."
         }
-      ]
+      ],
+      "openingSource": "CW 9i ¶ 184"
     },
     "027": {
       "territory": "movies",
@@ -2819,7 +2841,9 @@
           "at": 2930.9,
           "title": "Synchronicity and the scarab"
         }
-      ]
+      ],
+      "openingSource": "CW 18 ¶ 280",
+      "openingInOtherWords": true
     },
     "029": {
       "territory": "psyche",
@@ -3300,7 +3324,8 @@
           "book": "Princeton University Press, 1997",
           "text": "Nowadays we begin to admire the body again, and we are no longer afraid of admiring the beauty of the high mountains and the sea …"
         }
-      ]
+      ],
+      "openingSource": "Dream Analysis, p. 288"
     },
     "032": {
       "territory": "shadow",
@@ -3635,7 +3660,8 @@
             "individuation"
           ]
         }
-      ]
+      ],
+      "openingSource": "Analytical Psychology, p. 8"
     },
     "035": {
       "territory": "everyday",
@@ -3993,7 +4019,8 @@
             "individuation"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 17 ¶ 250"
     },
     "037": {
       "territory": "psyche",
@@ -4078,7 +4105,9 @@
             "complex"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 2 ¶ 893",
+      "openingInOtherWords": true
     },
     "038": {
       "territory": "everyday",
@@ -4353,7 +4382,8 @@
             "repression"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 13 ¶ 481"
     },
     "040": {
       "territory": "numinous",
@@ -4502,7 +4532,8 @@
             "alchemy-opus"
           ]
         }
-      ]
+      ],
+      "openingSource": "Memories, Dreams, Reflections, p. 91"
     },
     "041": {
       "territory": "psyche",
@@ -4580,7 +4611,9 @@
             "consciousness"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 11 ¶ 530",
+      "openingInOtherWords": true
     },
     "042": {
       "territory": "numinous",
@@ -5530,7 +5563,8 @@
             "individuation"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 13 ¶ 331"
     },
     "047": {
       "territory": "movies",
@@ -5701,7 +5735,8 @@
             "shadow"
           ]
         }
-      ]
+      ],
+      "openingSource": "Children's Dreams"
     },
     "048": {
       "territory": "numinous",
@@ -6050,7 +6085,9 @@
             "archetype"
           ]
         }
-      ]
+      ],
+      "openingSource": "Letters, Vol. 2, p. 308",
+      "openingInOtherWords": true
     },
     "050": {
       "territory": "numinous",
@@ -6227,7 +6264,8 @@
             "individuation"
           ]
         }
-      ]
+      ],
+      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 398"
     },
     "051": {
       "territory": "everyday",
@@ -6585,7 +6623,9 @@
             "projection"
           ]
         }
-      ]
+      ],
+      "openingSource": "C.G. Jung Speaking: Interviews and Encounters, p. 390",
+      "openingInOtherWords": true
     },
     "053": {
       "territory": "shadow",
@@ -7613,7 +7653,8 @@
             "possession"
           ]
         }
-      ]
+      ],
+      "openingSource": "Dream Analysis, p. 283"
     },
     "057": {
       "territory": "numinous",
@@ -7930,7 +7971,8 @@
             "mandala"
           ]
         }
-      ]
+      ],
+      "openingSource": "Zarathustra Seminar, p. 45"
     },
     "058": {
       "territory": "everyday",
@@ -8211,7 +8253,9 @@
             "consciousness"
           ]
         }
-      ]
+      ],
+      "openingSource": "Letters, Vol. 1, p. 236",
+      "openingInOtherWords": true
     },
     "059": {
       "territory": "psyche",
@@ -8916,7 +8960,8 @@
             "coniunctio"
           ]
         }
-      ]
+      ],
+      "openingSource": "CW 7 ¶ 360"
     },
     "062": {
       "territory": "jung",
