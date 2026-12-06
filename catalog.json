@@ -21,6 +21,7 @@
         "005 - A History of Consciousness",
         "044 - On Consciousness",
         "064 - On the Personal Unconscious",
+        "066 - On Affect & Emotion",
         "034 - On Complexes",
         "037 - On Associations",
         "012 - Perception & Experience",
@@ -676,6 +677,10 @@
         {
           "to": "031",
           "why": "Libido, felt in the body"
+        },
+        {
+          "to": "066",
+          "why": "Emotion, psychic energy that carries us away"
         }
       ],
       "loudness": -18.1,
@@ -9923,6 +9928,93 @@
         }
       ],
       "openingSource": "CW 18 ¶ 1122"
+    },
+    "066": {
+      "territory": "psyche",
+      "tags": [
+        "affect",
+        "complex",
+        "possession",
+        "consciousness",
+        "feeling"
+      ],
+      "links": [
+        {
+          "to": "034",
+          "why": "Complexes, where a stuck emotion goes on living"
+        },
+        {
+          "to": "016",
+          "why": "Possession, when an emotion takes over the ego"
+        },
+        {
+          "to": "046",
+          "why": "Suffering lived through, the fire that gives light"
+        }
+      ],
+      "mentions": [],
+      "loudness": -15.9,
+      "takeaways": [
+        "For Jung an emotion is not a feeling: you hold a feeling, an emotion holds you, and you notice it first in your body.",
+        "Emotions are older than we are: they come from layers we share with every person and even with animals, so in them we turn collective.",
+        "What earlier cultures called the work of a god we now call our own emotion, which lays on each person a weight once shared.",
+        "An emotion marks where we are not yet adapted; one that is never lived through gets stuck, becomes a complex and can possess us.",
+        "Notice it, name it, reflect on it and let it burn out somewhere safe: worked through, an emotion becomes a source of consciousness."
+      ],
+      "chapters": [
+        {
+          "at": 33.8,
+          "title": "What moves us, and the walls we build"
+        },
+        {
+          "at": 207.59,
+          "title": "Affect: something done to me"
+        },
+        {
+          "at": 346.87,
+          "title": "Emotion is not feeling, in Jung's terms"
+        },
+        {
+          "at": 513.46,
+          "title": "Older than us: emotion and the animal"
+        },
+        {
+          "at": 746.05,
+          "title": "The gods became our emotions"
+        },
+        {
+          "at": 1055.76,
+          "title": "Psychic epidemics and emotion seekers"
+        },
+        {
+          "at": 1202.51,
+          "title": "Emotion where adaptation is weakest"
+        },
+        {
+          "at": 1443.02,
+          "title": "Stuck emotion becomes a complex"
+        },
+        {
+          "at": 1596.44,
+          "title": "Lowered consciousness and possession"
+        },
+        {
+          "at": 1904.78,
+          "title": "Name it, reflect, live it out safely"
+        },
+        {
+          "at": 2167.72,
+          "title": "Fire that burns and gives light"
+        },
+        {
+          "at": 2337.68,
+          "title": "Summary: no light without emotion"
+        }
+      ],
+      "midroll": {
+        "at": 632.98,
+        "length": 19.77
+      }
     }
   },
   "featured": [
