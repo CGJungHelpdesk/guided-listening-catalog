@@ -48,6 +48,8 @@ MIN_WORD_FIX_LETTERS = 4
 MIN_EPISODE_SHARE = 0.9
 MAX_TRIM_SECONDS = 300
 MAX_MIDROLL_SECONDS = 120  # ContentLimits.maxMidrollSeconds
+MAX_AUDIO_CUTS = 4         # ContentLimits.maxAudioCuts
+MAX_AUDIO_CUT_SECONDS = 300  # AudioTimeline: each cut 0 to 5 minutes (D-178)
 EVERYDAY_WORDS = {
     "that", "with", "this", "from", "have", "they", "were", "been", "what", "when", "there", "their",
     "which", "would", "about", "said", "like", "just", "people", "think", "know", "because", "also",
@@ -60,6 +62,7 @@ EVERYDAY_WORDS = {
 MAX_DEFINITION = 280
 MAX_LINE = 155
 MAX_TAGLINE = 65
+MAX_QUESTION = 240
 
 # Episode text rules (docs/CONTENT.md, docs/briefs/episode-text-guide-2026-11-06.md, D-085).
 # Errors only with --strict-text; warnings otherwise.
@@ -247,9 +250,29 @@ def check_catalog(cat, known, previous, jung_terms=()):
                 ep_ok(int(m.group(1)), f"topic {tid}")
         if len(t.get("tagline") or "") > MAX_TAGLINE:
             warn(f"topic {tid}.tagline: over {MAX_TAGLINE} characters")
-        for field in ("name", "tagline", "about"):
+        for field in ("name", "tagline", "about", "question"):
             if "—" in (t.get(field) or ""):
                 warn(f"topic {tid}.{field}: em dash")
+        if len(t.get("question") or "") > MAX_QUESTION:
+            warn(f"topic {tid}.question: over {MAX_QUESTION} characters")
+        # The ending's quote, picked by hand (D-204 (3)): a reading of one of the
+        # journey's own episodes, its words taken from that reading, 25 words at most.
+        end = t.get("ending")
+        if end is not None:
+            num = str(end.get("episode", ""))
+            words = (end.get("text") or "").strip()
+            in_journey = any(e.startswith(num + " - ") for e in t.get("journey", []))
+            refs = ((cat.get("episodes") or {}).get(num) or {}).get("quoteRefs") or []
+            ref = next((r for r in refs if r.get("kind") in ("reading", "paraphrase")
+                        and abs(float(r.get("at") or -1) - float(end.get("at") or -2)) < 0.5), None)
+            if not in_journey:
+                error(f"topic {tid}.ending: episode {num} is not in this journey")
+            elif ref is None:
+                error(f"topic {tid}.ending: no reading of {num} at {end.get('at')}")
+            elif not words or words.rstrip(" …").rstrip(".") not in ref.get("text", ""):
+                error(f"topic {tid}.ending: text is not taken from the reading of {num} at {end.get('at')}")
+            if len(words.split()) > 25:
+                error(f"topic {tid}.ending: over 25 words (CONTENT.md)")
 
     terr = {x.get("id") for x in cat.get("territories") or []}
     for x in cat.get("territories") or []:
@@ -344,6 +367,23 @@ def check_catalog(cat, known, previous, jung_terms=()):
                 error(f"{where}.midroll needs 'at' and 'length' in seconds")
             elif midroll["at"] < 0 or not 0 < midroll["length"] <= MAX_MIDROLL_SECONDS:
                 error(f"{where}.midroll: 'at' 0 or more, 'length' above 0 and at most {MAX_MIDROLL_SECONDS} s")
+        # The spans taken out between two audio versions, in the old seconds
+        # (D-178); the app drops all of an episode's cuts when one is out of range.
+        cuts = meta.get("audioCuts")
+        if cuts is not None:
+            if not isinstance(cuts, list) or len(cuts) > MAX_AUDIO_CUTS:
+                error(f"{where}.audioCuts: a list of at most {MAX_AUDIO_CUTS} cuts")
+            else:
+                for i, cut in enumerate(cuts):
+                    if (not isinstance(cut, dict) or not is_number(cut.get("at")) or not is_number(cut.get("length"))
+                            or cut["at"] < 0 or not 0 < cut["length"] <= MAX_AUDIO_CUT_SECONDS):
+                        error(f"{where}.audioCuts[{i}]: 'at' 0 or more, 'length' above 0 and at most {MAX_AUDIO_CUT_SECONDS} s")
+            if cuts and meta.get("audioVersion", 1) < 2:
+                error(f"{where}.audioCuts without an audioVersion of 2 or more: the cuts would never apply")
+        for field in ("audioVersion", "transcriptVersion"):
+            v = meta.get(field)
+            if v is not None and (not isinstance(v, int) or isinstance(v, bool) or v < 1):
+                error(f"{where}.{field} = {v!r}: a whole number, 1 or more")
 
         chapters = meta.get("chapters") or []
         if len(chapters) > MAX_CHAPTERS:
