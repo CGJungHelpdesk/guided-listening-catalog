@@ -4538,7 +4538,7 @@
         {
           "at": 584.82,
           "end": 625.23,
-          "kind": "reading",
+          "kind": "paraphrase",
           "source": "CW 18 ¶ 836",
           "book": "The Symbolic Life",
           "text": "The mere fact that they have such ideas isolates them from their fellow men and exposes them to an irresistible panic …",
@@ -4704,7 +4704,7 @@
         {
           "at": 661.03,
           "end": 700.57,
-          "kind": "reading",
+          "kind": "paraphrase",
           "source": "CW 11 ¶ 440",
           "book": "Psychology and Religion: West and East",
           "text": "… the unconscious, in sharpest contrast to consciousness and its contents, has a tendency to personify itself in a uniform way …",
@@ -4716,7 +4716,7 @@
         {
           "at": 826.4,
           "end": 846.77,
-          "kind": "reading",
+          "kind": "paraphrase",
           "source": "CW 18 ¶ 1418",
           "book": "The Symbolic Life",
           "text": "The unconscious is a living psychic entity which, it seems, is relatively autonomous, behaving as if it were a personality with intentions of its own.",
@@ -4898,7 +4898,7 @@
         {
           "at": 2153.59,
           "end": 2197.84,
-          "kind": "reading",
+          "kind": "paraphrase",
           "source": "Letters, Vol. 1, p. 280-281",
           "book": "Routledge, 2015",
           "text": "The hermaphrodite is certainly an archetype. It stands for a union of opposites and is probably a duality symbol equivalent to Aquarius …",
@@ -7386,7 +7386,7 @@
         {
           "at": 3979.92,
           "end": 4003.13,
-          "kind": "reading",
+          "kind": "paraphrase",
           "source": "CW 13 ¶ 59",
           "book": "Alchemical Studies",
           "text": "The Logos principle is nothing personal, but is in the deepest sense impersonal",
