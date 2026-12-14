@@ -374,7 +374,7 @@
       "quoteRefs": [
         {
           "at": 183.59,
-          "end": 207.95,
+          "end": 207.94,
           "kind": "paraphrase",
           "source": "Analytical Psychology, p. 8",
           "book": "Princeton University Press, 2012",
@@ -1759,7 +1759,7 @@
       "quoteRefs": [
         {
           "at": 437.42,
-          "end": 456.66,
+          "end": 456.65,
           "kind": "reading",
           "source": "CW 7 ¶ 110",
           "book": "Two Essays on Analytical Psychology",
@@ -1808,7 +1808,7 @@
         },
         {
           "at": 2595.46,
-          "end": 2634.81,
+          "end": 2634.8,
           "kind": "reading",
           "source": "CW 15 ¶ 72",
           "book": "The Spirit in Man, Art, and Literature",
@@ -1960,7 +1960,7 @@
         },
         {
           "at": 2698.26,
-          "end": 2746.37,
+          "end": 2746.38,
           "kind": "reading",
           "source": "Dream Analysis, p. 255",
           "book": "Princeton University Press, 1984",
@@ -2239,7 +2239,7 @@
         },
         {
           "at": 2668.5,
-          "end": 2737.75,
+          "end": 2737.74,
           "kind": "paraphrase",
           "source": "Letters, Vol. 2, p. 347",
           "book": "Routledge, 1990",
@@ -2857,7 +2857,7 @@
         },
         {
           "at": 2533.57,
-          "end": 2555.73,
+          "end": 2555.72,
           "kind": "reading",
           "source": "Dream Symbols of the Individuation Process, p. 93",
           "book": "Princeton University Press, 2019",
@@ -3370,7 +3370,7 @@
         },
         {
           "at": 1885.82,
-          "end": 1940.26,
+          "end": 1940.27,
           "kind": "reading",
           "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 1081",
           "book": "Princeton University Press, 1997",
@@ -3483,6 +3483,18 @@
           "concepts": [
             "psyche",
             "soul"
+          ]
+        },
+        {
+          "at": 532.91,
+          "end": 582.38,
+          "kind": "reading",
+          "source": "History of Modern Psychology, p. 12",
+          "book": "Princeton University Press, 2019",
+          "text": "Body and soul are one being. We do not suffer in just an isolated corner of the whole. If a part suffers, the whole suffers.",
+          "concepts": [
+            "soul",
+            "psyche"
           ]
         },
         {
@@ -4035,7 +4047,7 @@
         },
         {
           "at": 702.88,
-          "end": 744.13,
+          "end": 744.12,
           "kind": "reading",
           "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 1341",
           "book": "Princeton University Press, 1997",
@@ -4180,6 +4192,17 @@
           "text": "It is quite true that contact with nature makes one more or less unconscious; in that respect the influence of nature is hostile.",
           "concepts": [
             "consciousness"
+          ]
+        },
+        {
+          "at": 2552.71,
+          "end": 2566.84,
+          "kind": "reading",
+          "source": "Children's Dreams",
+          "book": "Princeton University Press, 2008 · page not given",
+          "text": "These natural things are never traumatic; otherwise, the whole of Africa would have a hell of a neurosis …",
+          "concepts": [
+            "neurosis"
           ]
         }
       ],
@@ -4513,6 +4536,17 @@
           ]
         },
         {
+          "at": 584.82,
+          "end": 625.23,
+          "kind": "reading",
+          "source": "CW 18 ¶ 836",
+          "book": "The Symbolic Life",
+          "text": "The mere fact that they have such ideas isolates them from their fellow men and exposes them to an irresistible panic …",
+          "concepts": [
+            "collective-unconscious"
+          ]
+        },
+        {
           "at": 905.21,
           "end": 949.41,
           "kind": "reading",
@@ -4668,6 +4702,30 @@
           ]
         },
         {
+          "at": 661.03,
+          "end": 700.57,
+          "kind": "reading",
+          "source": "CW 11 ¶ 440",
+          "book": "Psychology and Religion: West and East",
+          "text": "… the unconscious, in sharpest contrast to consciousness and its contents, has a tendency to personify itself in a uniform way …",
+          "concepts": [
+            "unconscious",
+            "self"
+          ]
+        },
+        {
+          "at": 826.4,
+          "end": 846.77,
+          "kind": "reading",
+          "source": "CW 18 ¶ 1418",
+          "book": "The Symbolic Life",
+          "text": "The unconscious is a living psychic entity which, it seems, is relatively autonomous, behaving as if it were a personality with intentions of its own.",
+          "concepts": [
+            "unconscious",
+            "complex"
+          ]
+        },
+        {
           "at": 922.91,
           "end": 961.36,
           "kind": "reading",
@@ -4820,7 +4878,7 @@
         },
         {
           "at": 1757.0,
-          "end": 1796.91,
+          "end": 1796.9,
           "kind": "reading",
           "source": "Dream Analysis, p. 242-243",
           "book": "Princeton University Press, 1984",
@@ -4835,6 +4893,18 @@
           "text": "The second fish represents the Antichrist and the decay of Christianity.",
           "concepts": [
             "aion"
+          ]
+        },
+        {
+          "at": 2153.59,
+          "end": 2197.84,
+          "kind": "reading",
+          "source": "Letters, Vol. 1, p. 280-281",
+          "book": "Routledge, 2015",
+          "text": "The hermaphrodite is certainly an archetype. It stands for a union of opposites and is probably a duality symbol equivalent to Aquarius …",
+          "concepts": [
+            "archetype",
+            "opposites"
           ]
         },
         {
@@ -5023,11 +5093,22 @@
       "quoteRefs": [
         {
           "at": 168.04,
-          "end": 234.79,
+          "end": 234.78,
           "kind": "reading",
           "source": "Psychology of Yoga and Meditation, p. 178",
           "book": "Princeton University Press, 2020",
           "text": "… yet no one stops to consider that not a single cultural artifact would exist if it did not grow out of the finest imagining.",
+          "concepts": [
+            "fantasy"
+          ]
+        },
+        {
+          "at": 286.37,
+          "end": 306.15,
+          "kind": "reading",
+          "source": "On Dreams and the East, p. 215",
+          "book": "Princeton University Press, 2025",
+          "text": "There is nothing man-made known to you that is not fantasy.",
           "concepts": [
             "fantasy"
           ]
@@ -5237,11 +5318,22 @@
         },
         {
           "at": 1792.23,
-          "end": 1802.88,
+          "end": 1801.0,
           "kind": "reading",
           "source": "Dream Analysis, p. 172",
           "book": "Princeton University Press, 1984",
           "text": "That is one of the foolish ideas which men have. They think that Eros is sex, but not at all, Eros is relatedness.",
+          "concepts": [
+            "eros-logos"
+          ]
+        },
+        {
+          "at": 1801.0,
+          "end": 1802.88,
+          "kind": "reading",
+          "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 826",
+          "book": "Princeton University Press, 1997",
+          "text": "Eros is rooted in man's body …",
           "concepts": [
             "eros-logos"
           ]
@@ -5256,6 +5348,17 @@
           "concepts": [
             "great-mother",
             "anima"
+          ]
+        },
+        {
+          "at": 2878.17,
+          "end": 2917.95,
+          "kind": "reading",
+          "source": "Zarathustra Seminar, p. 471",
+          "book": "Princeton University Press, 1988",
+          "text": "… nobody causes pain to another person unless he himself suffers pain.",
+          "concepts": [
+            "shadow"
           ]
         },
         {
@@ -5402,6 +5505,17 @@
           "concepts": [
             "ego",
             "collective-unconscious"
+          ]
+        },
+        {
+          "at": 743.61,
+          "end": 762.88,
+          "kind": "reading",
+          "source": "CW 9i ¶ 638",
+          "book": "The Archetypes and the Collective Unconscious",
+          "text": "The ego is the expression of individual existence.",
+          "concepts": [
+            "ego"
           ]
         },
         {
@@ -5577,7 +5691,7 @@
       "quoteRefs": [
         {
           "at": 151.17,
-          "end": 190.14,
+          "end": 190.13,
           "kind": "reading",
           "source": "Dream Analysis, p. 701",
           "book": "Princeton University Press, 1984",
@@ -5835,7 +5949,7 @@
         },
         {
           "at": 756.09,
-          "end": 800.95,
+          "end": 800.96,
           "kind": "paraphrase",
           "source": "CW 11 ¶ 390",
           "book": "Psychology and Religion: West and East",
@@ -6061,7 +6175,7 @@
         },
         {
           "at": 1187.54,
-          "end": 1234.39,
+          "end": 1234.38,
           "kind": "reading",
           "source": "Zarathustra Seminar, p. 453",
           "book": "Princeton University Press, 1988",
@@ -6072,7 +6186,7 @@
         },
         {
           "at": 1211.35,
-          "end": 1234.39,
+          "end": 1234.38,
           "kind": "reading",
           "source": "CW 14 ¶ 202",
           "book": "Mysterium Coniunctionis",
@@ -6095,7 +6209,7 @@
         },
         {
           "at": 2110.13,
-          "end": 2132.67,
+          "end": 2132.66,
           "kind": "reading",
           "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 1081",
           "book": "Princeton University Press, 1997",
@@ -6293,7 +6407,7 @@
         },
         {
           "at": 1600.93,
-          "end": 1640.25,
+          "end": 1640.26,
           "kind": "reading",
           "source": "Zarathustra Seminar, p. 505",
           "book": "Princeton University Press, 1988",
@@ -6437,7 +6551,7 @@
         },
         {
           "at": 1744.86,
-          "end": 1768.65,
+          "end": 1768.64,
           "kind": "reading",
           "source": "Atom and Archetype, p. 60",
           "book": "Princeton University Press, 2001",
@@ -6800,7 +6914,7 @@
         },
         {
           "at": 607.22,
-          "end": 629.51,
+          "end": 629.5,
           "kind": "reading",
           "source": "CW 6 ¶ 602",
           "book": "Psychological Types",
@@ -7189,7 +7303,7 @@
         },
         {
           "at": 1270.3,
-          "end": 1288.16,
+          "end": 1288.15,
           "kind": "reading",
           "source": "Dream Analysis, p. 700",
           "book": "Princeton University Press, 1984",
@@ -7199,7 +7313,7 @@
           ]
         },
         {
-          "at": 1288.16,
+          "at": 1288.15,
           "end": 1319.69,
           "kind": "reading",
           "source": "Zarathustra Seminar, p. 537",
@@ -7211,7 +7325,7 @@
         },
         {
           "at": 1342.15,
-          "end": 1362.52,
+          "end": 1362.53,
           "kind": "reading",
           "source": "Dream Analysis, p. 702",
           "book": "Princeton University Press, 1984",
@@ -7270,8 +7384,20 @@
           ]
         },
         {
+          "at": 3979.92,
+          "end": 4003.13,
+          "kind": "reading",
+          "source": "CW 13 ¶ 59",
+          "book": "Alchemical Studies",
+          "text": "The Logos principle is nothing personal, but is in the deepest sense impersonal",
+          "concepts": [
+            "eros-logos",
+            "anima"
+          ]
+        },
+        {
           "at": 4003.19,
-          "end": 4027.0,
+          "end": 4026.99,
           "kind": "reading",
           "source": "Dream Analysis, p. 698",
           "book": "Princeton University Press, 1984",
@@ -8182,7 +8308,7 @@
       "quoteRefs": [
         {
           "at": 289.3,
-          "end": 310.99,
+          "end": 311.0,
           "kind": "paraphrase",
           "source": "CW 10 ¶ 195",
           "book": "Civilization in Transition",
@@ -8340,7 +8466,7 @@
         },
         {
           "at": 1860.7,
-          "end": 1904.15,
+          "end": 1904.14,
           "kind": "reading",
           "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 988",
           "book": "Princeton University Press, 1997",
@@ -9203,7 +9329,7 @@
         },
         {
           "at": 2668.84,
-          "end": 2692.12,
+          "end": 2692.11,
           "kind": "reading",
           "source": "Children's Dreams",
           "book": "Princeton University Press, 2008 · page not given",
@@ -9342,6 +9468,18 @@
           "concepts": [
             "projection",
             "alchemy-opus"
+          ]
+        },
+        {
+          "at": 1031.57,
+          "end": 1071.55,
+          "kind": "reading",
+          "source": "Dream Symbols of the Individuation Process, p. 134",
+          "book": "Princeton University Press, 2019",
+          "text": "Only ignorant people think we are seeking the metal, the material gold. What we are really seeking is our own gold …",
+          "concepts": [
+            "alchemy-opus",
+            "lapis"
           ]
         },
         {
@@ -9630,7 +9768,7 @@
         },
         {
           "at": 1889.37,
-          "end": 2043.89,
+          "end": 2043.88,
           "kind": "reading",
           "source": "Memories, Dreams, Reflections, p. 137",
           "book": "Random House, 1963",
