@@ -10745,7 +10745,250 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Pawel Czerwinski"
+      "coverPhoto": "Pawel Czerwinski",
+      "quoteRefs": [
+        {
+          "at": 193.64,
+          "end": 243.14,
+          "kind": "reading",
+          "source": "CW 18 ¶ 46",
+          "book": "The Symbolic Life",
+          "text": "Emotion is the thing that carries you away. You are thrown out of yourself; you are beside yourself.",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 218.79,
+          "end": 263.49,
+          "kind": "reading",
+          "source": "Consciousness and the Unconscious, p. 39",
+          "book": "Princeton University Press, 2022",
+          "text": "The term “affect” means a condition that has been brought about; the Latin affectum indicates that which has been done to me.",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 414.83,
+          "end": 436.81,
+          "kind": "reading",
+          "source": "Dream Symbols of the Individuation Process, p. 255",
+          "book": "Princeton University Press, 2019",
+          "text": "Emotions are states that have you, but if you have feeling, you have the feeling; the feeling does not have you.",
+          "concepts": [
+            "feeling"
+          ]
+        },
+        {
+          "at": 438.03,
+          "end": 458.24,
+          "kind": "reading",
+          "source": "Analytical Psychology, p. 130",
+          "book": "Princeton University Press, 2012",
+          "text": "Emotion is that sort of feeling which is a physiological condition, and which is perceived by sensation.",
+          "concepts": [
+            "feeling"
+          ]
+        },
+        {
+          "at": 553.29,
+          "end": 596.36,
+          "kind": "reading",
+          "source": "Consciousness and the Unconscious, p. 44",
+          "book": "Princeton University Press, 2022",
+          "text": "If you take an apple from a monkey he will get angry exactly like a human.",
+          "concepts": [
+            "collective-unconscious"
+          ]
+        },
+        {
+          "at": 598.29,
+          "end": 617.69,
+          "kind": "reading",
+          "source": "CW 6 ¶ 474",
+          "book": "Psychological Types",
+          "text": "But passion, as an elemental instinctive force, possesses little that is individual—it is something common to all men."
+        },
+        {
+          "at": 737.98,
+          "end": 784.28,
+          "kind": "reading",
+          "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 531",
+          "book": "Princeton University Press, 1997",
+          "text": "The inhabitants of Olympus are now all integrated into my poor psyche. That accounts for our inflation nowadays …",
+          "concepts": [
+            "inflation"
+          ]
+        },
+        {
+          "at": 857.05,
+          "end": 877.04,
+          "kind": "reading",
+          "source": "CW 18 ¶ 466",
+          "book": "The Symbolic Life",
+          "text": "What we find instead of God is a neurosis or something worse, and the fear of God has changed into a phobia or anxiety neurosis.",
+          "concepts": [
+            "neurosis"
+          ]
+        },
+        {
+          "at": 1048.51,
+          "end": 1096.13,
+          "kind": "reading",
+          "source": "CW 10 ¶ 471",
+          "book": "Civilization in Transition",
+          "text": "To a quite terrifying degree we are threatened by wars and revolutions which are nothing other than psychic epidemics."
+        },
+        {
+          "at": 1119.54,
+          "end": 1148.29,
+          "kind": "reading",
+          "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 1143",
+          "book": "Princeton University Press, 1997",
+          "text": "There are people who are always in search of emotions … because without them they feel dead."
+        },
+        {
+          "at": 1232.98,
+          "end": 1251.84,
+          "kind": "reading",
+          "source": "CW 9ii ¶ 15",
+          "book": "Aion",
+          "text": "Affects occur usually where adaptation is weakest, and at the same time they reveal the reason for its weakness …",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 1289.81,
+          "end": 1336.71,
+          "kind": "reading",
+          "source": "CW 18 ¶ 1312",
+          "book": "The Symbolic Life",
+          "text": "Emotional reaction always denotes an inferior adjustment. This does not necessarily mean that the adjustment is ineffectual."
+        },
+        {
+          "at": 1435.99,
+          "end": 1481.37,
+          "kind": "reading",
+          "source": "CW 8 ¶ 628",
+          "book": "The Structure and Dynamics of the Psyche",
+          "text": "… every affect tends to become an autonomous complex, to break away from the hierarchy of consciousness and, if possible, to drag the ego after it.",
+          "concepts": [
+            "affect",
+            "complex",
+            "ego"
+          ]
+        },
+        {
+          "at": 1520.16,
+          "end": 1538.76,
+          "kind": "reading",
+          "source": "CW 3 ¶ 74",
+          "book": "The Psychogenesis of Mental Disease",
+          "text": "… the repressed complexes (the carriers of affects) can no longer be eliminated from the conscious process; they remain operative …",
+          "concepts": [
+            "complex",
+            "affect"
+          ]
+        },
+        {
+          "at": 1625.38,
+          "end": 1645.91,
+          "kind": "reading",
+          "source": "Consciousness and the Unconscious, p. 81",
+          "book": "Princeton University Press, 2022",
+          "text": "The complex rules us; we are possessed by it. We drop from an active state into that of a passive sufferer.",
+          "concepts": [
+            "complex",
+            "possession"
+          ]
+        },
+        {
+          "at": 1693.29,
+          "end": 1738.27,
+          "kind": "reading",
+          "source": "Children's Dreams, p. 98",
+          "book": "Princeton University Press, 2008",
+          "text": "… we are possessed by an affect there because we completely identify with it. For in the affect we can totally be what we feel.",
+          "concepts": [
+            "affect",
+            "possession"
+          ]
+        },
+        {
+          "at": 1763.43,
+          "end": 1781.21,
+          "kind": "reading",
+          "source": "Letters, Vol. 2, p. 432",
+          "book": "Routledge, 1990",
+          "text": "With the exception of the English and the Buddhists, nobody is aware that an affect is in itself a morbid condition.",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 1803.41,
+          "end": 1824.31,
+          "kind": "reading",
+          "source": "CW 10 ¶ 680",
+          "book": "Civilization in Transition",
+          "text": "We can and should … “control” our affects and keep them in check, but we should know that we have to pay dearly for it.",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 1985.57,
+          "end": 2007.71,
+          "kind": "reading",
+          "source": "CW 9i ¶ 184",
+          "book": "The Archetypes and the Collective Unconscious",
+          "text": "… can be really overcome only if it is lived out to the full.",
+          "concepts": [
+            "complex"
+          ]
+        },
+        {
+          "at": 2134.0,
+          "end": 2173.98,
+          "kind": "reading",
+          "source": "CW 14 ¶ 192",
+          "book": "Mysterium Coniunctionis",
+          "text": "For desire only burns in order to burn itself out, and in and from this fire arises the true living spirit …",
+          "concepts": [
+            "libido"
+          ]
+        },
+        {
+          "at": 2158.32,
+          "end": 2173.98,
+          "kind": "reading",
+          "source": "Memories, Dreams, Reflections, p. 277",
+          "book": "Random House, 1963",
+          "text": "A man who has not passed through the inferno of his passions has never overcome them."
+        },
+        {
+          "at": 2238.38,
+          "end": 2302.3,
+          "kind": "reading",
+          "source": "CW 9i ¶ 179",
+          "book": "The Archetypes and the Collective Unconscious",
+          "text": "Conflict engenders fire, the fire of affects and emotions … it has two aspects, that of combustion and that of creating light.",
+          "concepts": [
+            "affect"
+          ]
+        },
+        {
+          "at": 2328.02,
+          "end": 2350.44,
+          "kind": "reading",
+          "source": "CW 9i ¶ 179",
+          "book": "The Archetypes and the Collective Unconscious",
+          "text": "There is no change from darkness to light or from inertia to movement without emotion."
+        }
+      ],
+      "openingSource": "Dream Symbols of the Individuation Process, p. 255"
     }
   },
   "featured": [
