@@ -361,6 +361,10 @@ def check_catalog(cat, known, previous, jung_terms=()):
             if len(named) > 1:
                 warn(f"{tw}: {len(named)} Jung terms ({', '.join(named)}); at most one per line (SHORT-7)")
             check_voice(line, tw)
+        # Shown as "Photo: NAME, Unsplash" on a shared passage card (D-276).
+        photo = meta.get("coverPhoto")
+        if photo is not None and (not isinstance(photo, str) or not 0 < len(photo.strip()) <= 60):
+            error(f"{where}.coverPhoto: a photographer's name, 1 to 60 characters")
         midroll = meta.get("midroll")
         if midroll is not None:
             if not isinstance(midroll, dict) or not is_number(midroll.get("at")) or not is_number(midroll.get("length")):
