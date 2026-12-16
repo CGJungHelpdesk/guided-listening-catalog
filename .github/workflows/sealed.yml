@@ -1,0 +1,56 @@
+name: Copy to the app
+# After every change on main: the encrypted copy for the app (app-content) and the transcripts for podcast
+# players (podcast-transcripts). Written in the app repository, tools/sealed/workflow.yml; this is a copy.
+# Runs only for main, never for a pull request, so the secrets stay out of unreviewed code.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalog.json"
+      - "glossary.json"
+      - "transcript-corrections.json"
+      - "schedule.json"
+      - "transcripts-delivered/**"
+      - "transcripts-words/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: copy-to-the-app
+jobs:
+  copy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          # The newest main, also when an older run waited for its turn.
+          ref: main
+          path: plain
+          persist-credentials: false
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          repository: CGJungHelpdesk/app-content
+          ssh-key: ${{ secrets.APP_CONTENT_KEY }}
+          path: app-content
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          repository: CGJungHelpdesk/podcast-transcripts
+          ssh-key: ${{ secrets.PODCAST_TRANSCRIPTS_KEY }}
+          path: podcast-transcripts
+      - name: Copy, and push what changed
+        env:
+          SEAL_KEY_SWIFT: ${{ secrets.SEAL_KEY_SWIFT }}
+          SEAL_KEY_FILE: ${{ runner.temp }}/SealedKey.swift
+        run: |
+          printf '%s\n' "$SEAL_KEY_SWIFT" > "$SEAL_KEY_FILE"
+          commit=$(git -C plain rev-parse --short HEAD)
+          for name in app-content podcast-transcripts; do
+            bash plain/tools/sealed/fill.sh "$name" plain "$name"
+            git -C "$name" add -A
+            if git -C "$name" diff --cached --quiet; then echo "nothing new for $name"; continue; fi
+            git -C "$name" -c user.name="CGJungHelpdesk" -c user.email="jung-helpdesk@mail.de" commit -q -m "Content of $commit"
+            git -C "$name" push -q origin HEAD:main
+            echo "$name now holds $commit"
+          done
