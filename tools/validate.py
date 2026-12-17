@@ -365,6 +365,10 @@ def check_catalog(cat, known, previous, jung_terms=()):
         photo = meta.get("coverPhoto")
         if photo is not None and (not isinstance(photo, str) or not 0 < len(photo.strip()) <= 60):
             error(f"{where}.coverPhoto: a photographer's name, 1 to 60 characters")
+        # The photographer's page, unsplash.com/@HANDLE, linked from Settings (D-296).
+        handle = meta.get("coverPhotoHandle")
+        if handle is not None and (not isinstance(handle, str) or not re.fullmatch(r"[A-Za-z0-9_.-]{1,40}", handle)):
+            error(f"{where}.coverPhotoHandle: an Unsplash user name, letters, digits, '_', '.', '-'")
         midroll = meta.get("midroll")
         if midroll is not None:
             if not isinstance(midroll, dict) or not is_number(midroll.get("at")) or not is_number(midroll.get("length")):
