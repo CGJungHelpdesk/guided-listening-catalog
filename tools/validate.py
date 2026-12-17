@@ -534,6 +534,9 @@ def check_glossary(glossary, catalog_tags):
             error(f"{where}: kind {kind!r} must be jung or keyword")
         if "mentions" in t and not isinstance(t["mentions"], bool):
             error(f"{where}: mentions must be true or false")
+        # The concept's own evening (D-299): such a concept gets no mix in the app.
+        if "episode" in t and not (isinstance(t["episode"], str) and re.fullmatch(r"\d{3}", t["episode"])):
+            error(f"{where}: episode must be NNN, the number of the evening about it")
         if "verified" in t and not isinstance(t["verified"], bool):
             error(f"{where}: verified must be true or false")
         for r in t.get("related") or []:
