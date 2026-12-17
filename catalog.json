@@ -887,6 +887,18 @@
             "sensation",
             "intuition"
           ]
+        },
+        {
+          "at": 2075.84,
+          "end": 2107.5,
+          "kind": "paraphrase",
+          "source": "Consciousness and the Unconscious, p. 22",
+          "book": "Princeton University Press, 2022",
+          "text": "Highly intuitive persons often have a somewhat veiled look, so that you cannot even tell whom or what they are looking at",
+          "concepts": [
+            "typology",
+            "intuition"
+          ]
         }
       ],
       "openingSource": "CW 7 ¶ 355",
