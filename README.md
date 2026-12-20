@@ -9,8 +9,11 @@ referenced by their `NNN` number prefix.
 
 The app's source lives in the private `guided-listening` repository.
 
+`quiz.json` holds the questions of the episodes whose quiz the host has read (from app
+version 1.11). It is built in the app repository by `tools/quiz_build.py`; change it there.
+
 **Checks.** A pull request that touches `catalog.json`, `glossary.json`,
-`transcript-corrections.json`, `quotes.json` or the delivered transcripts runs
+`transcript-corrections.json`, `quotes.json`, `quiz.json` or the delivered transcripts runs
 `tools/validate.py . --feed` (the workflow `validate.yml`): the app's own
 limits and rules, and every referenced episode against the feed. The file is a
 copy of `tools/validate.py` in the app repository; change it there and copy it

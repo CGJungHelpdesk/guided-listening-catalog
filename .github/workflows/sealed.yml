@@ -10,6 +10,7 @@ on:
       - "glossary.json"
       - "transcript-corrections.json"
       - "schedule.json"
+      - "quiz.json"
       - "transcripts-delivered/**"
       - "transcripts-words/**"
   workflow_dispatch:

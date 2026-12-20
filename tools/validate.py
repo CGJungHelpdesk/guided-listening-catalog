@@ -13,7 +13,7 @@ Usage: tools/validate.py [DIR] [--feed] [--max-episode N] [--previous-catalog PA
                       text pass over the 63 episodes)
 
 Checks catalog.json, glossary.json and transcript-corrections.json, and
-quotes.json when it exists, with the same limits the app enforces
+quotes.json and quiz.json when they exist, with the same limits the app enforces
 (GuidedListening/Catalog/ContentLimits.swift, D-051), and the text rules of
 docs/CONTENT.md and the episode text guide (D-085) as warnings. For the word
 fixes it also prints every whole-word hit of each rule over the delivered
@@ -42,6 +42,8 @@ MAX_TAKEAWAYS = 8
 MAX_QUOTE_REFS = 60      # ContentLimits.maxQuoteRefsPerEpisode
 MAX_QUOTE_CONCEPTS = 3   # ContentLimits.maxConceptsPerQuote
 MAX_QUOTE_WORDS = 25  # house cap on a shown passage of Jung's until the lawyer answers (D-096, COPY-5)
+QUIZ_STYLES = ("remember", "understand", "fun")  # QuizStyle in Quiz.swift
+QUIZ_QUESTIONS_PER_STYLE = 5                     # QuizFile.questionsPerStyle
 MAX_GLOSSARY_TERMS = 500
 MAX_WORD_FIX_RULES = 500
 MIN_WORD_FIX_LETTERS = 4
@@ -688,6 +690,49 @@ def check_quotes(quotes):
     return len(entries)
 
 
+def check_quiz(quiz, known):
+    """quiz.json (D-328): what Quiz.swift calls usable, or the episode would show no quiz on the phone."""
+    check_text_lengths(quiz, "quiz")
+    episodes = quiz.get("episodes") if isinstance(quiz, dict) else None
+    if not isinstance(episodes, dict):
+        error("quiz.episodes must be an object")
+        return 0
+    if quiz.get("schemaVersion") != 1:
+        error("quiz: schemaVersion must be 1, or every phone ignores the file")
+    for number, questions in episodes.items():
+        where = f"quiz {number}"
+        if not re.fullmatch(r"\d{3}", number):
+            error(f"{where}: the key must be a three-digit episode number")
+        elif known is not None and int(number) not in known:
+            error(f"{where}: episode not in the feed")
+        if not isinstance(questions, list) or not all(isinstance(q, dict) for q in questions):
+            error(f"{where}: must be a list of questions")
+            continue
+        for style in QUIZ_STYLES:
+            found = sum(q.get("style") == style for q in questions)
+            if found != QUIZ_QUESTIONS_PER_STYLE:
+                error(f"{where}: {found} questions for {style}, needs {QUIZ_QUESTIONS_PER_STYLE}")
+        for i, q in enumerate(questions, 1):
+            at = f"{where}, question {i}"
+            options, why, answer, start, end = (q.get(k) for k in ("options", "why", "answer", "at", "to"))
+            if q.get("style") not in QUIZ_STYLES:
+                error(f"{at}: unknown style, the whole file would not load")
+            if not isinstance(q.get("q"), str) or not q["q"].strip():
+                error(f"{at}: no question")
+            if not isinstance(options, list) or not 2 <= len(options) <= 4 or not all(isinstance(o, str) and o for o in options):
+                error(f"{at}: needs two to four options")
+                continue
+            if not isinstance(why, list) or len(why) != len(options) or not all(isinstance(w, str) and w for w in why):
+                error(f"{at}: needs one explanation for each option")
+            if type(answer) is not int or not 0 <= answer < len(options):
+                error(f"{at}: answer points at no option")
+            if not is_number(start) or start < 0:
+                error(f"{at}: at must be a moment in the episode")
+            elif end is not None and (not is_number(end) or end <= start):
+                error(f"{at}: to must come after at")
+    return len(episodes)
+
+
 def main():
     global strict_text
     args = sys.argv[1:]
@@ -736,6 +781,10 @@ def main():
     quotes = load(os.path.join(repo, "quotes.json"), MAX_FILE_BYTES)
     if quotes is not None:
         summary.append(f"quotes: {check_quotes(quotes)}")
+
+    quiz = load(os.path.join(repo, "quiz.json"), MAX_FILE_BYTES)
+    if quiz is not None:
+        summary.append(f"quiz: {check_quiz(quiz, known)} episodes")
 
     for w in warnings:
         print("warning:", w)
