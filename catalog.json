@@ -66,6 +66,7 @@
         "056 - A Shadow of Doubt",
         "030 - On Evil",
         "039 - On The Other",
+        "067 - On Introjection",
         "016 - Inflation & Possession",
         "024 - Persona & Groups",
         "032 - On Puer Aeternus",
@@ -74,7 +75,7 @@
         "014 - Symbols & The Third"
       ],
       "about": "The inner cast of characters: the shadow you'd rather not own, the persona you show the world, the other that speaks with your voice. This is the path Jung called individuation: the slow negotiation between everything you are, aimed at the Self that holds it together.",
-      "question": "What did you leave out to become who you are? Ten evenings on the shadow, the mask and the other in you, and on the slow path Jung called individuation.",
+      "question": "What did you leave out to become who you are? Eleven evenings on the shadow, the mask and the other in you, and on the slow path Jung called individuation.",
       "ending": {
         "episode": "056",
         "at": 1993.14,
@@ -1746,6 +1747,10 @@
         {
           "to": "030",
           "why": "When possession turns malignant"
+        },
+        {
+          "to": "067",
+          "why": "Inflation, when the gods are drawn into the ego"
         }
       ],
       "loudness": -18.4,
@@ -11068,6 +11073,257 @@
         }
       ],
       "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 1060"
+    },
+    "067": {
+      "territory": "shadow",
+      "tags": [
+        "projection",
+        "inflation",
+        "introversion",
+        "collective_unconscious",
+        "psyche"
+      ],
+      "links": [
+        {
+          "to": "017",
+          "why": "Projection, the movement in the opposite direction"
+        },
+        {
+          "to": "063",
+          "why": "Introversion, and whether it has to do with introjection"
+        },
+        {
+          "to": "031",
+          "why": "The body, one life with the psyche"
+        }
+      ],
+      "mentions": [
+        {
+          "at": 36.74,
+          "to": "063"
+        },
+        {
+          "at": 1486.18,
+          "to": "032"
+        },
+        {
+          "at": 2379.62,
+          "to": "017"
+        }
+      ],
+      "loudness": -15.9,
+      "takeaways": [
+        "Projection puts something of mine out into the world; introjection draws something of the world into me, sometimes until the two become one.",
+        "Jung calls one a process of introversion and the other of extraversion, but these are directions, not types: everyone does both.",
+        "Empathy is introjection done actively; taken too far, we identify with the object, and when the object is a god, the ego inflates.",
+        "Between clinging and pushing away Jung puts a vessel: an image, a dream or a drawing that stands outside yet stays personal.",
+        "Body and psyche belong to one life: each can affect the other, and neither explains the other away."
+      ],
+      "chapters": [
+        {
+          "at": 19.88,
+          "title": "Introjection, a word Jung rarely used"
+        },
+        {
+          "at": 150.01,
+          "title": "Projection: what is mine, put outside"
+        },
+        {
+          "at": 379.74,
+          "title": "Subject and object, near and far"
+        },
+        {
+          "at": 620.05,
+          "title": "The Romantics drew the world in"
+        },
+        {
+          "at": 826.33,
+          "title": "Empathy as active introjection"
+        },
+        {
+          "at": 1027.37,
+          "title": "Identification and inflation"
+        },
+        {
+          "at": 1200.61,
+          "title": "A vessel between self and object"
+        },
+        {
+          "at": 1520.2,
+          "title": "Archetypes as deposit and imprint"
+        },
+        {
+          "at": 1627.89,
+          "title": "As above, so below"
+        },
+        {
+          "at": 1824.1,
+          "title": "Body and psyche as one life"
+        },
+        {
+          "at": 2107.24,
+          "title": "Jung on ghosts and vitamins"
+        },
+        {
+          "at": 2245.72,
+          "title": "Summary: processes, not types"
+        }
+      ],
+      "openingSource": "Dream Interpretation Ancient & Modern, p. 78",
+      "coverPhoto": "Yana Tes",
+      "coverPhotoHandle": "redzarra",
+      "quoteRefs": [
+        {
+          "at": 150.01,
+          "end": 188.44,
+          "kind": "reading",
+          "source": "CW 6 ¶ 783",
+          "book": "Psychological Types",
+          "text": "PROJECTION means the expulsion of a subjective content into an object; it is the opposite of introjection …",
+          "concepts": [
+            "projection"
+          ]
+        },
+        {
+          "at": 272.82,
+          "end": 294.55,
+          "kind": "reading",
+          "source": "CW 6 ¶ 784",
+          "book": "Psychological Types",
+          "text": "… it does not lead to ingestion and assimilation but to differentiation and separation of subject from object.",
+          "concepts": [
+            "projection",
+            "introversion"
+          ]
+        },
+        {
+          "at": 532.98,
+          "end": 556.39,
+          "kind": "reading",
+          "source": "CW 6 ¶ 768",
+          "book": "Psychological Types",
+          "text": "… assimilation to the object requires empathy … and an investment of the object with libido …",
+          "concepts": [
+            "extraversion",
+            "libido"
+          ]
+        },
+        {
+          "at": 665.32,
+          "end": 688.65,
+          "kind": "reading",
+          "source": "Dream Interpretation Ancient & Modern, p. 81",
+          "book": "Princeton University Press, 2014",
+          "text": "The fact that we speak about the unconscious at all is a direct inheritance from the Romantic spirit.",
+          "concepts": [
+            "unconscious"
+          ]
+        },
+        {
+          "at": 689.8,
+          "end": 714.11,
+          "kind": "reading",
+          "source": "CW 18 ¶ 1739",
+          "book": "The Symbolic Life",
+          "text": "It was the essence of Romanticism to “experience” the psyche rather than to “investigate” it.",
+          "concepts": [
+            "psyche"
+          ]
+        },
+        {
+          "at": 826.33,
+          "end": 864.65,
+          "kind": "reading",
+          "source": "CW 6 ¶ 768",
+          "book": "Psychological Types",
+          "text": "A passive and an active introjection may be distinguished: transference phenomena in the treatment of the neuroses belong to the former category …",
+          "concepts": [
+            "transference"
+          ]
+        },
+        {
+          "at": 918.08,
+          "end": 958.2,
+          "kind": "reading",
+          "source": "CW 6 ¶ 500",
+          "book": "Psychological Types",
+          "text": "He becomes the object. He identifies himself with it and in this way gets outside himself."
+        },
+        {
+          "at": 1068.0,
+          "end": 1115.71,
+          "kind": "reading",
+          "source": "Visions: Notes of the Seminar Given in 1930–1934, p. 1289",
+          "book": "Princeton University Press, 1997",
+          "text": "It is always a sort of one-sided inflation which accounts for such inhuman and devilish devices.",
+          "concepts": [
+            "inflation"
+          ]
+        },
+        {
+          "at": 1303.73,
+          "end": 1346.16,
+          "kind": "reading",
+          "source": "Zarathustra Seminar, p. 1321",
+          "book": "Princeton University Press, 1988",
+          "text": "I cannot tell them it is a projection without providing a vessel in which to receive the reflux.",
+          "concepts": [
+            "projection"
+          ]
+        },
+        {
+          "at": 1537.43,
+          "end": 1561.37,
+          "kind": "reading",
+          "source": "CW 8 ¶ 729",
+          "book": "The Structure and Dynamics of the Psyche",
+          "text": "… a deposit of world-processes embedded in the structure of the brain and the sympathetic nervous system …",
+          "concepts": [
+            "collective-unconscious"
+          ]
+        },
+        {
+          "at": 1870.99,
+          "end": 1916.64,
+          "kind": "reading",
+          "source": "CW 7 ¶ 194",
+          "book": "Two Essays on Analytical Psychology",
+          "text": "… psyche and body are not separate entities but one and the same life.",
+          "concepts": [
+            "psyche"
+          ]
+        },
+        {
+          "at": 2126.85,
+          "end": 2169.47,
+          "kind": "reading",
+          "source": "CW 11 ¶ 777",
+          "book": "Psychology and Religion: West and East",
+          "text": "There everybody believes in ghosts, here everybody believes in vitamins."
+        },
+        {
+          "at": 2184.94,
+          "end": 2224.92,
+          "kind": "reading",
+          "source": "CW 11 ¶ 784",
+          "book": "Psychology and Religion: West and East",
+          "text": "Formerly, men called the gods unfavourable: now we prefer to call it a neurosis, and we seek the cause in lack of vitamins …",
+          "concepts": [
+            "neurosis"
+          ]
+        },
+        {
+          "at": 2335.98,
+          "end": 2353.8,
+          "kind": "reading",
+          "source": "Dream Interpretation Ancient & Modern, p. 79",
+          "book": "Princeton University Press, 2014",
+          "text": "There are extraverts as well as introverts among the Romantics … Introjection need not be connected to the attitude of introversion.",
+          "concepts": [
+            "introversion"
+          ]
+        }
+      ]
     }
   },
   "featured": [

@@ -299,11 +299,36 @@
         "animus",
         "participation-mystique",
         "alchemy-opus",
-        "god-image"
+        "god-image",
+        "introjection"
       ],
       "tag": "projection",
       "kind": "jung",
       "episode": "017"
+    },
+    {
+      "id": "introjection",
+      "term": "introjection",
+      "aliases": [
+        "introjections",
+        "introject",
+        "introjects",
+        "introjected",
+        "introjecting"
+      ],
+      "definition": "The opposite of projection: \"an indrawing of the object into the subjective sphere of interest\". Something outside is taken in and treated as part of oneself, on purpose in empathy, without noticing in transference.",
+      "source": "CW 6 ¶ 767",
+      "verified": true,
+      "line": "You can introject something so much, it becomes so close and so personal, that you become identical with it.",
+      "lineFrom": "067",
+      "related": [
+        "projection",
+        "participation-mystique",
+        "inflation",
+        "extraversion",
+        "transference"
+      ],
+      "kind": "jung"
     },
     {
       "id": "compensation",
