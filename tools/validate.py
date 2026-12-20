@@ -365,6 +365,10 @@ def check_catalog(cat, known, previous, jung_terms=()):
         photo = meta.get("coverPhoto")
         if photo is not None and (not isinstance(photo, str) or not 0 < len(photo.strip()) <= 60):
             error(f"{where}.coverPhoto: a photographer's name, 1 to 60 characters")
+        # The photographer's page, unsplash.com/@HANDLE, linked from Settings (D-296).
+        handle = meta.get("coverPhotoHandle")
+        if handle is not None and (not isinstance(handle, str) or not re.fullmatch(r"[A-Za-z0-9_.-]{1,40}", handle)):
+            error(f"{where}.coverPhotoHandle: an Unsplash user name, letters, digits, '_', '.', '-'")
         midroll = meta.get("midroll")
         if midroll is not None:
             if not isinstance(midroll, dict) or not is_number(midroll.get("at")) or not is_number(midroll.get("length")):
@@ -534,6 +538,9 @@ def check_glossary(glossary, catalog_tags):
             error(f"{where}: kind {kind!r} must be jung or keyword")
         if "mentions" in t and not isinstance(t["mentions"], bool):
             error(f"{where}: mentions must be true or false")
+        # The concept's own evening (D-299): such a concept gets no mix in the app.
+        if "episode" in t and not (isinstance(t["episode"], str) and re.fullmatch(r"\d{3}", t["episode"])):
+            error(f"{where}: episode must be NNN, the number of the evening about it")
         if "verified" in t and not isinstance(t["verified"], bool):
             error(f"{where}: verified must be true or false")
         for r in t.get("related") or []:

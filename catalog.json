@@ -302,7 +302,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Kyle Loftus"
+      "coverPhoto": "Kyle Loftus",
+      "coverPhotoHandle": "kyleloftusstudios"
     },
     "002": {
       "territory": "psyche",
@@ -408,7 +409,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Nikola Đuza"
+      "coverPhoto": "Nikola Đuza",
+      "coverPhotoHandle": "nikolalsvk"
     },
     "003": {
       "territory": "psyche",
@@ -516,7 +518,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Umberto"
+      "coverPhoto": "Umberto",
+      "coverPhotoHandle": "umby"
     },
     "004": {
       "territory": "jung",
@@ -600,7 +603,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "@alfonsmc10"
+      "coverPhoto": "AMC Photo",
+      "coverPhotoHandle": "alfonsmc10"
     },
     "005": {
       "territory": "psyche",
@@ -704,7 +708,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Oliver Sjöström"
+      "coverPhoto": "Oliver Sjöström",
+      "coverPhotoHandle": "ollivves"
     },
     "006": {
       "territory": "psyche",
@@ -788,7 +793,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Teryll KerrDouglas"
+      "coverPhoto": "Teryll KerrDouglas",
+      "coverPhotoHandle": "kerrtisy"
     },
     "007": {
       "territory": "psyche",
@@ -882,6 +888,18 @@
             "sensation",
             "intuition"
           ]
+        },
+        {
+          "at": 2075.84,
+          "end": 2107.5,
+          "kind": "paraphrase",
+          "source": "Consciousness and the Unconscious, p. 22",
+          "book": "Princeton University Press, 2022",
+          "text": "Highly intuitive persons often have a somewhat veiled look, so that you cannot even tell whom or what they are looking at",
+          "concepts": [
+            "typology",
+            "intuition"
+          ]
         }
       ],
       "openingSource": "CW 7 ¶ 355",
@@ -893,7 +911,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Nathan Dumlao"
+      "coverPhoto": "Nathan Dumlao",
+      "coverPhotoHandle": "nate_dumlao"
     },
     "008": {
       "territory": "everyday",
@@ -986,7 +1005,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Eilis Garvey"
+      "coverPhoto": "Eilis Garvey",
+      "coverPhotoHandle": "eilisgarvey"
     },
     "009": {
       "territory": "numinous",
@@ -1066,7 +1086,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Simon Goetz"
+      "coverPhoto": "Simon Goetz",
+      "coverPhotoHandle": "slgoetz"
     },
     "010": {
       "territory": "numinous",
@@ -1166,7 +1187,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Lydia Gulinkina"
+      "coverPhoto": "Lydia Gulinkina",
+      "coverPhotoHandle": "madamrazor"
     },
     "011": {
       "territory": "numinous",
@@ -1281,7 +1303,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Johannes Plenio"
+      "coverPhoto": "Johannes Plenio",
+      "coverPhotoHandle": "jplenio"
     },
     "012": {
       "territory": "psyche",
@@ -1404,7 +1427,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Debashis RC Biswas"
+      "coverPhoto": "Debashis RC Biswas",
+      "coverPhotoHandle": "rcsalbum"
     },
     "013": {
       "territory": "numinous",
@@ -1483,7 +1507,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "David Rodrigo"
+      "coverPhoto": "David Rodrigo",
+      "coverPhotoHandle": "david__r"
     },
     "014": {
       "territory": "numinous",
@@ -1587,7 +1612,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Raimond Klavins"
+      "coverPhoto": "Raimond Klavins",
+      "coverPhotoHandle": "raimondklavins"
     },
     "015": {
       "territory": "shadow",
@@ -1705,7 +1731,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Jon Geng"
+      "coverPhoto": "Jon Geng",
+      "coverPhotoHandle": "jongeng"
     },
     "016": {
       "territory": "shadow",
@@ -1849,9 +1876,12 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Tomáš Nožina"
+      "coverPhoto": "Tomáš Nožina",
+      "coverPhotoHandle": "tomasnozina"
     },
     "017": {
+      "coverPhoto": "Tom Barrett",
+      "coverPhotoHandle": "wistomsin",
       "territory": "shadow",
       "tags": [
         "shadow",
@@ -2086,7 +2116,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Damon Lam"
+      "coverPhoto": "Damon Lam",
+      "coverPhotoHandle": "dayday95"
     },
     "019": {
       "territory": "movies",
@@ -2166,7 +2197,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Pawel Czerwinski"
+      "coverPhoto": "Pawel Czerwinski",
+      "coverPhotoHandle": "pawel_czerwinski"
     },
     "020": {
       "territory": "jung",
@@ -2282,7 +2314,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Hal Gatewood"
+      "coverPhoto": "Hal Gatewood",
+      "coverPhotoHandle": "halacious"
     },
     "021": {
       "territory": "jung",
@@ -2365,7 +2398,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Raimond Klavins"
+      "coverPhoto": "Raimond Klavins",
+      "coverPhotoHandle": "raimondklavins"
     },
     "022": {
       "territory": "movies",
@@ -2468,7 +2502,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Alecsander Alves"
+      "coverPhoto": "Alecsander Alves",
+      "coverPhotoHandle": "alecs"
     },
     "023": {
       "territory": "jung",
@@ -2564,7 +2599,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Patrick Tomasso"
+      "coverPhoto": "Patrick Tomasso",
+      "coverPhotoHandle": "impatrickt"
     },
     "024": {
       "territory": "shadow",
@@ -2660,7 +2696,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Dan Dennis"
+      "coverPhoto": "Dan Dennis",
+      "coverPhotoHandle": "cameramandan83"
     },
     "025": {
       "territory": "movies",
@@ -2736,7 +2773,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Gabriel Ramos"
+      "coverPhoto": "Gabriel Ramos",
+      "coverPhotoHandle": "gabrieluizramos"
     },
     "026": {
       "territory": "everyday",
@@ -2940,7 +2978,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Chase Baker"
+      "coverPhoto": "Chase Baker",
+      "coverPhotoHandle": "sandbarproductions"
     },
     "027": {
       "territory": "movies",
@@ -3019,7 +3058,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Mark Olsen"
+      "coverPhoto": "Mark Olsen",
+      "coverPhotoHandle": "markolsen"
     },
     "028": {
       "territory": "jung",
@@ -3104,7 +3144,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Rohan Makhecha"
+      "coverPhoto": "Rohan Makhecha",
+      "coverPhotoHandle": "rohanmakhecha"
     },
     "029": {
       "territory": "psyche",
@@ -3214,7 +3255,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Ochir-Erdene Oyunmedeg"
+      "coverPhoto": "Ochir-Erdene Oyunmedeg",
+      "coverPhotoHandle": "chiklad"
     },
     "030": {
       "territory": "shadow",
@@ -3431,7 +3473,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Jan Kopřiva"
+      "coverPhoto": "Jan Kopřiva",
+      "coverPhotoHandle": "jxk"
     },
     "031": {
       "territory": "everyday",
@@ -3626,7 +3669,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Kasey McCoy"
+      "coverPhoto": "Kasey McCoy",
+      "coverPhotoHandle": "wildmooncreative"
     },
     "032": {
       "territory": "shadow",
@@ -3790,7 +3834,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Artur Matosyan"
+      "coverPhoto": "Artur Matosyan",
+      "coverPhotoHandle": "artmatters"
     },
     "033": {
       "territory": "psyche",
@@ -3870,7 +3915,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Konsepta Studio"
+      "coverPhoto": "Konsepta Studio",
+      "coverPhotoHandle": "konseptastudio"
     },
     "034": {
       "territory": "psyche",
@@ -3989,7 +4035,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Lucas K"
+      "coverPhoto": "Lucas K",
+      "coverPhotoHandle": "aznbokchoy"
     },
     "035": {
       "territory": "everyday",
@@ -4253,7 +4300,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Studio Pizza"
+      "coverPhoto": "Studio Pizza",
+      "coverPhotoHandle": "studiopizza"
     },
     "036": {
       "territory": "everyday",
@@ -4377,7 +4425,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Mohammad Alizade"
+      "coverPhoto": "Mohammad Alizade",
+      "coverPhotoHandle": "mohamadaz"
     },
     "037": {
       "territory": "psyche",
@@ -4473,7 +4522,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "NASA"
+      "coverPhoto": "NASA",
+      "coverPhotoHandle": "nasa"
     },
     "038": {
       "territory": "everyday",
@@ -4663,7 +4713,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Jouwen Wang"
+      "coverPhoto": "Jouwen Wang",
+      "coverPhotoHandle": "sodacheese"
     },
     "039": {
       "territory": "shadow",
@@ -4802,7 +4853,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Hal Gatewood"
+      "coverPhoto": "Hal Gatewood",
+      "coverPhotoHandle": "halacious"
     },
     "040": {
       "territory": "numinous",
@@ -4973,7 +5025,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Pawel Czerwinski"
+      "coverPhoto": "Pawel Czerwinski",
+      "coverPhotoHandle": "pawel_czerwinski"
     },
     "041": {
       "territory": "psyche",
@@ -5062,7 +5115,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Hilda Trinidad"
+      "coverPhoto": "Hilda Trinidad",
+      "coverPhotoHandle": "htrinidad"
     },
     "042": {
       "territory": "numinous",
@@ -5233,7 +5287,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Patrick Hendry"
+      "coverPhoto": "Patrick Hendry",
+      "coverPhotoHandle": "worldsbetweenlines"
     },
     "043": {
       "territory": "movies",
@@ -5433,7 +5488,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "grey wight"
+      "coverPhoto": "grey wight",
+      "coverPhotoHandle": "greyxwight"
     },
     "044": {
       "territory": "psyche",
@@ -5657,7 +5713,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Leon Contreras"
+      "coverPhoto": "Leon Contreras",
+      "coverPhotoHandle": "lc_photography"
     },
     "045": {
       "territory": "movies",
@@ -5872,7 +5929,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Leti Kugler"
+      "coverPhoto": "Leti Kugler",
+      "coverPhotoHandle": "leti_kugler"
     },
     "046": {
       "territory": "numinous",
@@ -6102,7 +6160,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Clay Banks"
+      "coverPhoto": "Clay Banks",
+      "coverPhotoHandle": "claybanks"
     },
     "047": {
       "territory": "movies",
@@ -6283,7 +6342,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Julian Myles"
+      "coverPhoto": "Julian Myles",
+      "coverPhotoHandle": "julianmylesphoto"
     },
     "048": {
       "territory": "numinous",
@@ -6502,7 +6562,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Aaron"
+      "coverPhoto": "Aaron",
+      "coverPhotoHandle": "ar0n"
     },
     "049": {
       "territory": "numinous",
@@ -6652,7 +6713,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Trophim Laptev"
+      "coverPhoto": "Trophim Laptev",
+      "coverPhotoHandle": "laptevtro"
     },
     "050": {
       "territory": "numinous",
@@ -6839,7 +6901,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Bruno van der Kraan"
+      "coverPhoto": "Bruno van der Kraan",
+      "coverPhotoHandle": "brunovdkraan"
     },
     "051": {
       "territory": "everyday",
@@ -7118,7 +7181,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Harli Marten"
+      "coverPhoto": "Harli Marten",
+      "coverPhotoHandle": "harlimarten"
     },
     "052": {
       "territory": "numinous",
@@ -7217,7 +7281,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Marc Thunis"
+      "coverPhoto": "Marc Thunis",
+      "coverPhotoHandle": "cyrus_smith"
     },
     "053": {
       "territory": "shadow",
@@ -7511,7 +7576,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Susan Wilkinson"
+      "coverPhoto": "Susan Wilkinson",
+      "coverPhotoHandle": "susan_wilkinson"
     },
     "054": {
       "territory": "numinous",
@@ -7701,7 +7767,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Viva Luna Studios"
+      "coverPhoto": "Viva Luna Studios",
+      "coverPhotoHandle": "vivalunastudios"
     },
     "055": {
       "territory": "movies",
@@ -8000,7 +8067,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Markus Spiske"
+      "coverPhoto": "Markus Spiske",
+      "coverPhotoHandle": "markusspiske"
     },
     "056": {
       "territory": "shadow",
@@ -8294,7 +8362,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Hal Gatewood"
+      "coverPhoto": "Hal Gatewood",
+      "coverPhotoHandle": "halacious"
     },
     "057": {
       "territory": "numinous",
@@ -8621,7 +8690,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "pranav ck"
+      "coverPhoto": "pranav ck",
+      "coverPhotoHandle": "pranavck"
     },
     "058": {
       "territory": "everyday",
@@ -8913,7 +8983,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Shiromani Kant"
+      "coverPhoto": "Shiromani Kant",
+      "coverPhotoHandle": "shiromanikant"
     },
     "059": {
       "territory": "psyche",
@@ -9219,7 +9290,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Xuancong Meng"
+      "coverPhoto": "Xuancong Meng",
+      "coverPhotoHandle": "quarkpixel"
     },
     "060": {
       "territory": "psyche",
@@ -9428,7 +9500,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Marek Pavlik"
+      "coverPhoto": "Marek Pavlik",
+      "coverPhotoHandle": "marpicek"
     },
     "061": {
       "territory": "numinous",
@@ -9658,7 +9731,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Susan Wilkinson"
+      "coverPhoto": "Susan Wilkinson",
+      "coverPhotoHandle": "susan_wilkinson"
     },
     "062": {
       "territory": "jung",
@@ -9923,7 +9997,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Jan Antonin Kolar"
+      "coverPhoto": "Jan Antonin Kolar",
+      "coverPhotoHandle": "jankolar"
     },
     "063": {
       "territory": "psyche",
@@ -10185,7 +10260,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Ayman Rakib"
+      "coverPhoto": "Ayman Rakib",
+      "coverPhotoHandle": "mr_ayman"
     },
     "064": {
       "territory": "psyche",
@@ -10488,7 +10564,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Azlyn Abdulla"
+      "coverPhoto": "Azlyn Abdulla",
+      "coverPhotoHandle": "azlyn"
     },
     "065": {
       "territory": "jung",
@@ -10654,7 +10731,8 @@
       ],
       "audioVersion": 2,
       "transcriptVersion": 2,
-      "coverPhoto": "Thomas T"
+      "coverPhoto": "Thomas T",
+      "coverPhotoHandle": "pyssling240"
     },
     "066": {
       "territory": "psyche",
@@ -10751,6 +10829,7 @@
       "audioVersion": 2,
       "transcriptVersion": 2,
       "coverPhoto": "Pawel Czerwinski",
+      "coverPhotoHandle": "pawel_czerwinski",
       "quoteRefs": [
         {
           "at": 193.64,
@@ -10993,7 +11072,7 @@
           "text": "There is no change from darkness to light or from inertia to movement without emotion."
         }
       ],
-      "openingSource": "Dream Symbols of the Individuation Process, p. 255"
+      "openingSource": "Visions: Notes of the Seminar Given in 1930–1934, p. 1060"
     },
     "067": {
       "territory": "shadow",

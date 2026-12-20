@@ -24,7 +24,8 @@
         "self"
       ],
       "tag": "archetypes",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "059"
     },
     {
       "id": "collective-unconscious",
@@ -46,7 +47,8 @@
         "psychoid"
       ],
       "tag": "collective_unconscious",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "002"
     },
     {
       "id": "personal-unconscious",
@@ -64,7 +66,8 @@
         "feeling-toned-complex"
       ],
       "tag": "personal_unconscious",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "064"
     },
     {
       "id": "self",
@@ -88,7 +91,8 @@
         "coniunctio"
       ],
       "tag": "self",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "018"
     },
     {
       "id": "ego",
@@ -133,7 +137,8 @@
         "attitude"
       ],
       "tag": "persona",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "024"
     },
     {
       "id": "shadow",
@@ -157,7 +162,8 @@
         "complex"
       ],
       "tag": "shadow",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "017"
     },
     {
       "id": "anima",
@@ -226,7 +232,8 @@
         "mandala"
       ],
       "tag": "individuation",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "015"
     },
     {
       "id": "complex",
@@ -248,7 +255,8 @@
         "ego"
       ],
       "tag": "complex",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "034"
     },
     {
       "id": "libido",
@@ -295,7 +303,8 @@
         "introjection"
       ],
       "tag": "projection",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "017"
     },
     {
       "id": "introjection",
@@ -363,7 +372,8 @@
         "archetype"
       ],
       "tag": "symbol",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "014"
     },
     {
       "id": "transcendent-function",
@@ -399,7 +409,8 @@
         "symbol"
       ],
       "tag": "active_imagination",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "009"
     },
     {
       "id": "synchronicity",
@@ -420,7 +431,8 @@
         "numinous"
       ],
       "tag": "synchronicity",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "010"
     },
     {
       "id": "enantiodromia",
@@ -476,7 +488,8 @@
         "archetype"
       ],
       "tag": "inflation",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "016"
     },
     {
       "id": "possession",
@@ -498,7 +511,8 @@
         "shadow"
       ],
       "tag": "possession",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "016"
     },
     {
       "id": "mana-personality",
@@ -542,7 +556,8 @@
         "archetype",
         "hero",
         "wise-old-man"
-      ]
+      ],
+      "episode": "032"
     },
     {
       "id": "senex",
@@ -666,7 +681,8 @@
         "individuation"
       ],
       "tag": "mandala",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "018"
     },
     {
       "id": "quaternity",
@@ -736,7 +752,8 @@
         "active-imagination"
       ],
       "tag": "alchemy",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "061"
     },
     {
       "id": "nigredo-albedo-rubedo",
@@ -829,7 +846,8 @@
         "intuition"
       ],
       "tag": "introversion",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "063"
     },
     {
       "id": "extraversion",
@@ -855,7 +873,8 @@
         "intuition"
       ],
       "tag": "extroversion",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "063"
     },
     {
       "id": "thinking",
@@ -949,7 +968,8 @@
         "inferior-function"
       ],
       "tag": "intuition",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "029"
     },
     {
       "id": "superior-function",
@@ -993,7 +1013,8 @@
         "quaternity",
         "compensation"
       ],
-      "tag": "inferior"
+      "tag": "inferior",
+      "episode": "060"
     },
     {
       "id": "auxiliary-function",
@@ -1075,7 +1096,8 @@
         "coniunctio"
       ],
       "tag": "eros",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "053"
     },
     {
       "id": "numinous",
@@ -1137,7 +1159,8 @@
         "synchronicity"
       ],
       "tag": "aion",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "040"
     },
     {
       "id": "unus-mundus",
@@ -1257,7 +1280,8 @@
         "personal-unconscious"
       ],
       "tag": "association_experiment",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "037"
     },
     {
       "id": "feeling-toned-complex",
@@ -1299,7 +1323,8 @@
         "psyche"
       ],
       "tag": "neurosis",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "003"
     },
     {
       "id": "psyche",
@@ -1389,7 +1414,8 @@
         "anima"
       ],
       "tag": "dreams",
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "011"
     },
     {
       "id": "affect",
@@ -1402,7 +1428,8 @@
       "lineFrom": "034",
       "related": [],
       "kind": "jung",
-      "tag": "affect"
+      "tag": "affect",
+      "episode": "066"
     },
     {
       "id": "analytical-psychology",
@@ -1415,7 +1442,8 @@
       "lineFrom": "026",
       "related": [],
       "kind": "jung",
-      "tag": "analytical_psychology"
+      "tag": "analytical_psychology",
+      "episode": "026"
     },
     {
       "id": "astrology",
@@ -1428,7 +1456,8 @@
       "lineFrom": "010",
       "related": [],
       "kind": "keyword",
-      "tag": "astrology"
+      "tag": "astrology",
+      "episode": "010"
     },
     {
       "id": "consciousness",
@@ -1441,7 +1470,8 @@
       "lineFrom": "005",
       "related": [],
       "kind": "jung",
-      "tag": "consciousness"
+      "tag": "consciousness",
+      "episode": "044"
     },
     {
       "id": "creative",
@@ -1454,7 +1484,8 @@
       "lineFrom": "013",
       "related": [],
       "kind": "keyword",
-      "tag": "creative"
+      "tag": "creative",
+      "episode": "013"
     },
     {
       "id": "culture",
@@ -1506,7 +1537,8 @@
       "lineFrom": "006",
       "related": [],
       "kind": "keyword",
-      "tag": "dynamics"
+      "tag": "dynamics",
+      "episode": "006"
     },
     {
       "id": "east",
@@ -1519,7 +1551,8 @@
       "lineFrom": "021",
       "related": [],
       "kind": "keyword",
-      "tag": "east"
+      "tag": "east",
+      "episode": "021"
     },
     {
       "id": "family",
@@ -1545,7 +1578,8 @@
       "lineFrom": "042",
       "related": [],
       "kind": "jung",
-      "tag": "fantasy"
+      "tag": "fantasy",
+      "episode": "042"
     },
     {
       "id": "father",
@@ -1558,7 +1592,8 @@
       "lineFrom": "008",
       "related": [],
       "kind": "keyword",
-      "tag": "father"
+      "tag": "father",
+      "episode": "008"
     },
     {
       "id": "female",
@@ -1584,7 +1619,8 @@
       "lineFrom": "020",
       "related": [],
       "kind": "keyword",
-      "tag": "freud"
+      "tag": "freud",
+      "episode": "020"
     },
     {
       "id": "god",
@@ -1610,7 +1646,8 @@
       "lineFrom": "024",
       "related": [],
       "kind": "keyword",
-      "tag": "groups"
+      "tag": "groups",
+      "episode": "024"
     },
     {
       "id": "hysteria",
@@ -1623,7 +1660,8 @@
       "lineFrom": "003",
       "related": [],
       "kind": "keyword",
-      "tag": "hysteria"
+      "tag": "hysteria",
+      "episode": "003"
     },
     {
       "id": "images",
@@ -1688,7 +1726,8 @@
       "lineFrom": "023",
       "related": [],
       "kind": "keyword",
-      "tag": "jung"
+      "tag": "jung",
+      "mentions": false
     },
     {
       "id": "life",
@@ -1701,7 +1740,8 @@
       "lineFrom": "001",
       "related": [],
       "kind": "keyword",
-      "tag": "life"
+      "tag": "life",
+      "episode": "001"
     },
     {
       "id": "making-conscious",
@@ -1753,7 +1793,8 @@
       "lineFrom": "008",
       "related": [],
       "kind": "keyword",
-      "tag": "mother"
+      "tag": "mother",
+      "episode": "008"
     },
     {
       "id": "myth",
@@ -1805,7 +1846,8 @@
       "lineFrom": "012",
       "related": [],
       "kind": "keyword",
-      "tag": "perception"
+      "tag": "perception",
+      "episode": "012"
     },
     {
       "id": "primitives",
@@ -1844,7 +1886,8 @@
       "lineFrom": "004",
       "related": [],
       "kind": "keyword",
-      "tag": "psychology"
+      "tag": "psychology",
+      "mentions": false
     },
     {
       "id": "psychosis",
@@ -1857,7 +1900,8 @@
       "lineFrom": "003",
       "related": [],
       "kind": "keyword",
-      "tag": "psychosis"
+      "tag": "psychosis",
+      "episode": "003"
     },
     {
       "id": "relationships",
@@ -1870,7 +1914,8 @@
       "lineFrom": "051",
       "related": [],
       "kind": "keyword",
-      "tag": "relationships"
+      "tag": "relationships",
+      "episode": "051"
     },
     {
       "id": "religion",
@@ -1909,7 +1954,8 @@
       "lineFrom": "003",
       "related": [],
       "kind": "keyword",
-      "tag": "schizophrenia"
+      "tag": "schizophrenia",
+      "episode": "003"
     },
     {
       "id": "science",
@@ -1935,7 +1981,8 @@
       "lineFrom": "014",
       "related": [],
       "kind": "jung",
-      "tag": "the-third"
+      "tag": "the-third",
+      "episode": "014"
     },
     {
       "id": "therapy",
@@ -1948,7 +1995,8 @@
       "lineFrom": "026",
       "related": [],
       "kind": "keyword",
-      "tag": "therapy"
+      "tag": "therapy",
+      "episode": "026"
     },
     {
       "id": "transference",
@@ -1974,7 +2022,8 @@
       "lineFrom": "007",
       "related": [],
       "kind": "jung",
-      "tag": "typology"
+      "tag": "typology",
+      "episode": "007"
     },
     {
       "id": "ufos",
@@ -1987,7 +2036,8 @@
       "lineFrom": "052",
       "related": [],
       "kind": "keyword",
-      "tag": "ufos"
+      "tag": "ufos",
+      "episode": "052"
     },
     {
       "id": "unconscious",
@@ -2013,7 +2063,8 @@
       "lineFrom": "021",
       "related": [],
       "kind": "keyword",
-      "tag": "west"
+      "tag": "west",
+      "episode": "021"
     },
     {
       "id": "yoga",
@@ -2083,7 +2134,8 @@
         "astrology",
         "occult"
       ],
-      "kind": "jung"
+      "kind": "jung",
+      "episode": "054"
     }
   ]
 }
