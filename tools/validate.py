@@ -50,6 +50,9 @@ MIN_WORD_FIX_LETTERS = 4
 MIN_EPISODE_SHARE = 0.9
 MAX_TRIM_SECONDS = 300
 MAX_MIDROLL_SECONDS = 120  # ContentLimits.maxMidrollSeconds
+MAX_MIDROLL_BLOCKS = 3     # ContentLimits.maxMidrollBlocks
+MAX_LENGTHS_PER_MIDROLL = 4  # ContentLimits.maxLengthsPerMidroll
+MIN_MIDROLL_MIX_GAP = 2.5  # twice MidrollPlan.tolerance and some: closer mixes cannot be told apart
 MAX_AUDIO_CUTS = 4         # ContentLimits.maxAudioCuts
 MAX_AUDIO_CUT_SECONDS = 300  # AudioTimeline: each cut 0 to 5 minutes (D-178)
 EVERYDAY_WORDS = {
@@ -222,6 +225,26 @@ def check_voice(text, where):
         text_rule(f"{where}: exclamation mark (VOICE-7)")
 
 
+def check_midroll_lengths(blocks):
+    """The lengths of the messages in block A, B and C (D-339). The app tells from a file's length
+    which are in it, so every mix of them must differ from every other by MIN_MIDROLL_MIX_GAP."""
+    if not isinstance(blocks, list) or len(blocks) > MAX_MIDROLL_BLOCKS or not all(
+            isinstance(b, list) and len(b) <= MAX_LENGTHS_PER_MIDROLL
+            and all(is_number(s) and 0 < s <= MAX_MIDROLL_SECONDS for s in b) for b in blocks):
+        error(f"midrollLengths: at most {MAX_MIDROLL_BLOCKS} lists (A, B, C) of at most {MAX_LENGTHS_PER_MIDROLL} "
+              f"lengths, each above 0 and at most {MAX_MIDROLL_SECONDS} s")
+        return
+    mixes = [0]
+    for block in blocks:
+        mixes += [m + s for m in mixes for s in block]
+    mixes.sort()
+    for shorter, longer in zip(mixes, mixes[1:]):
+        if longer - shorter < MIN_MIDROLL_MIX_GAP:
+            error(f"midrollLengths: two mixes of the blocks add {shorter:g} s and {longer:g} s, under "
+                  f"{MIN_MIDROLL_MIX_GAP} s apart, so the app cannot tell them apart: make one message longer or shorter")
+            return
+
+
 def check_catalog(cat, known, previous, jung_terms=()):
     check_text_lengths(cat, "catalog")
     ob = cat.get("onboarding")
@@ -371,12 +394,19 @@ def check_catalog(cat, known, previous, jung_terms=()):
         handle = meta.get("coverPhotoHandle")
         if handle is not None and (not isinstance(handle, str) or not re.fullmatch(r"[A-Za-z0-9_.-]{1,40}", handle)):
             error(f"{where}.coverPhotoHandle: an Unsplash user name, letters, digits, '_', '.', '-'")
-        midroll = meta.get("midroll")
-        if midroll is not None:
-            if not isinstance(midroll, dict) or not is_number(midroll.get("at")) or not is_number(midroll.get("length")):
-                error(f"{where}.midroll needs 'at' and 'length' in seconds")
-            elif midroll["at"] < 0 or not 0 < midroll["length"] <= MAX_MIDROLL_SECONDS:
-                error(f"{where}.midroll: 'at' 0 or more, 'length' above 0 and at most {MAX_MIDROLL_SECONDS} s")
+        # The app finds the mid-rolls in a file by these (D-339); one value out of range and the
+        # app reads none of the episode's.
+        points, length = meta.get("midrolls"), meta.get("audioLength")
+        if length is not None and (not is_number(length) or not 120 < length < 86_400):
+            error(f"{where}.audioLength: seconds, above 120 and under a day")
+        elif points is not None:
+            if length is None:
+                error(f"{where}.midrolls without audioLength: the app could not tell which are in a file")
+            elif (not isinstance(points, list) or len(points) > MAX_MIDROLL_BLOCKS
+                    or not all(is_number(p) and 0 < p < length for p in points)):
+                error(f"{where}.midrolls: at most {MAX_MIDROLL_BLOCKS} points in seconds, inside the audio")
+        if "midroll" in meta:
+            error(f"{where}.midroll: no longer read since 1.11, use midrolls and midrollLengths (D-339)")
         # The spans taken out between two audio versions, in the old seconds
         # (D-178); the app drops all of an episode's cuts when one is out of range.
         cuts = meta.get("audioCuts")
@@ -488,6 +518,8 @@ def check_catalog(cat, known, previous, jung_terms=()):
 
     if cat.get("trim") is not None:
         check_trim(cat["trim"], "trim")
+    if cat.get("midrollLengths") is not None:
+        check_midroll_lengths(cat["midrollLengths"])
     if cat.get("loudnessTarget") is not None and not is_number(cat["loudnessTarget"]):
         error("loudnessTarget must be a number")
     if "quotesHidden" in cat and not isinstance(cat["quotesHidden"], bool):
