@@ -13,7 +13,9 @@ guard args.count == 3 else { fail("usage: seal <plain folder> <output folder>") 
 let (source, target) = (URL(fileURLWithPath: args[1]), URL(fileURLWithPath: args[2]))
 let files = FileManager.default
 var names = ["catalog.json", "glossary.json", "transcript-corrections.json"]
-if files.fileExists(atPath: source.appendingPathComponent("schedule.json").path) { names.append("schedule.json") }
+for name in ["schedule.json", "quiz.json"] where files.fileExists(atPath: source.appendingPathComponent(name).path) {
+    names.append(name)
+}
 for (folder, ending) in [("transcripts-words", ".json"), ("transcripts-delivered", ".vtt")] {
     guard let found = try? files.contentsOfDirectory(atPath: source.appendingPathComponent(folder).path) else {
         fail("no folder \(folder)")

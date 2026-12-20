@@ -1,0 +1,768 @@
+{
+ "schemaVersion": 1,
+ "episodes": {
+  "017": [
+   {
+    "style": "remember",
+    "q": "In Marcus's Star Wars example, what makes Vader a picture of Luke's shadow?",
+    "options": [
+     "He is the father Luke never knew",
+     "He is all that Luke is not",
+     "He is stronger than Luke could be"
+    ],
+    "answer": 1,
+    "why": [
+     "That is the film's twist. The episode looks at their opposite qualities.",
+     "Luke is young and uncontrolled, Vader calm and controlled: two sides of the same coin.",
+     "Strength is not the point. Each has what the other lacks."
+    ],
+    "at": 826.557,
+    "to": 850.525
+   },
+   {
+    "style": "remember",
+    "q": "What did the people in both African valleys tell Jung about their neighbours?",
+    "options": [
+     "That the others were horrible",
+     "That they shared the same ancestors",
+     "That the valleys were once at war"
+    ],
+    "answer": 0,
+    "why": [
+     "Each valley warned him about the other, and in the one he visited everybody was perfectly normal.",
+     "Neither side spoke of anything shared. Each saw only the bad in the other.",
+     "No old war comes up. The dark picture of the neighbours was a projection."
+    ],
+    "at": 2357.43,
+    "to": 2377.814
+   },
+   {
+    "style": "remember",
+    "q": "What did the young man who had \"thought about everything\" overlook in his talks with Jung?",
+    "options": [
+     "A friendship he had broken off",
+     "His anger towards his parents",
+     "Living on a teacher's money"
+    ],
+    "answer": 2,
+    "why": [
+     "There was a friend, but the trouble was what he took from her.",
+     "He had talked about his childhood and family at length. The gap lay elsewhere.",
+     "He took holidays on a teacher's money and saw nothing wrong with it, even when Jung asked."
+    ],
+    "at": 2617.82,
+    "to": 2639.125
+   },
+   {
+    "style": "remember",
+    "q": "What does the film Moneyball show with its team of odd-looking players?",
+    "options": [
+     "Looks hide what people can do",
+     "A hated rival can become a teammate",
+     "A team grows strong by facing its shadow"
+    ],
+    "answer": 0,
+    "why": [
+     "Others were put off by their looks; he checked how far they throw and how fast they run.",
+     "Hate belongs to the shadow. This example is about the halo effect.",
+     "Nobody faces a shadow here. The manager simply looks at the numbers."
+    ],
+    "at": 1924.33,
+    "to": 1946.752
+   },
+   {
+    "style": "remember",
+    "q": "What happens when you learn music theory, in Marcus's example of perception?",
+    "options": [
+     "You lose the joy of simple songs",
+     "The same song sounds different",
+     "You hear what the composer felt"
+    ],
+    "answer": 1,
+    "why": [
+     "The episode speaks of a different experience, not of a poorer one.",
+     "Knowing rhythm, notes and chords changes how you experience a song.",
+     "It is your own perception that changes as your consciousness grows."
+    ],
+    "at": 981.261,
+    "to": 1002.331
+   },
+   {
+    "style": "understand",
+    "q": "A tireless worker cannot stand a relaxed colleague. What would this episode suggest?",
+    "options": [
+     "The colleague has a bigger shadow",
+     "The worker truly values fairness",
+     "Ease is missing in the worker"
+    ],
+    "answer": 2,
+    "why": [
+     "The strong feeling points back to the person who has it.",
+     "That is how it feels from inside. The episode asks what the dislike hides.",
+     "What we dislike so strongly can be something we should learn ourselves."
+    ],
+    "at": 2217.19,
+    "to": 2236.391
+   },
+   {
+    "style": "understand",
+    "q": "What does Jung mean by saying that a projection needs a hook?",
+    "options": [
+     "Some likeness must be there",
+     "Someone must provoke it on purpose",
+     "It can land on anyone at all by chance"
+    ],
+    "answer": 0,
+    "why": [
+     "A projection does not come from nothing; the other person must offer something it can stick to.",
+     "No intention is needed. A resemblance is enough.",
+     "Jung says the opposite: there has to be a relation."
+    ],
+    "at": 2025.65,
+    "to": 2050.632
+   },
+   {
+    "style": "understand",
+    "q": "Which person shows the golden shadow that some modern Jungians speak of?",
+    "options": [
+     "One who hides a shameful deed well",
+     "One who overlooks a real gift",
+     "One who boasts of every success"
+    ],
+    "answer": 1,
+    "why": [
+     "That is the shadow as most people know it, the dark part.",
+     "The shadow also holds good qualities that a person does not recognise as good.",
+     "Golden here means valuable and unseen, not shown off."
+    ],
+    "at": 478.966,
+    "to": 502.477
+   },
+   {
+    "style": "understand",
+    "q": "Why is killing Vader in the cave useless for Luke?",
+    "options": [
+     "The real Vader is somewhere else",
+     "The shadow grows back twice as strong",
+     "The shadow must be taken in"
+    ],
+    "answer": 2,
+    "why": [
+     "True in the story, but the face in the helmet is Luke's own.",
+     "Ignoring the shadow makes it stronger. Killing it simply has no effect.",
+     "Luke finds his own face in the helmet: what is part of him has to be integrated."
+    ],
+    "at": 2778.67,
+    "to": 2802.995
+   },
+   {
+    "style": "understand",
+    "q": "Someone sees nothing bad in themselves. What would Jung's line about the man without a shadow suggest?",
+    "options": [
+     "They have already faced their shadow",
+     "They do not know their shadow",
+     "They have less shadow than most people"
+    ],
+    "answer": 1,
+    "why": [
+     "Whoever has faced it knows what they are able to do.",
+     "Feeling harmless is the sign of not knowing one's shadow, not of having none.",
+     "Everybody has a shadow. Some have just not noticed it."
+    ],
+    "at": 1076.37,
+    "to": 1098.202
+   },
+   {
+    "style": "fun",
+    "q": "Before you marry, which test does Marcus pass on as a saying?",
+    "options": [
+     "See each other very ill once",
+     "Put up a wardrobe together without a quarrel",
+     "Ask a close friend about their temper"
+    ],
+    "answer": 0,
+    "why": [
+     "When someone is ill or under extreme stress, what they usually hold back comes out.",
+     "Stress would show there too, but the saying is about illness.",
+     "Friends do see a person's shadow, but that is the advice for finding your own."
+    ],
+    "at": 1301.77,
+    "to": 1320.553
+   },
+   {
+    "style": "fun",
+    "q": "Which of these does Marcus say Jung compared with handling the shadow?",
+    "options": [
+     "Wrestling",
+     "Spring cleaning",
+     "Dancing"
+    ],
+    "answer": 2,
+    "why": [
+     "Close, as judo is on the list. The aim is to bring together, though, not to pin down.",
+     "Tempting, but the shadow is not thrown out. It is brought home.",
+     "Diplomacy, dancing or judo: you move with the shadow instead of fighting it."
+    ],
+    "at": 2804.31,
+    "to": 2827.992
+   },
+   {
+    "style": "fun",
+    "q": "True or false: as Marcus explains it, colours are out there in the world?",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 1,
+    "why": [
+     "It certainly looks that way. But the wavelengths are outside, and the colours are ours.",
+     "Outside there are only wavelengths. The colours are added by us, and Marcus calls that a projection."
+    ],
+    "at": 1556.26,
+    "to": 1579.976
+   },
+   {
+    "style": "fun",
+    "q": "Which town do people in Marcus's home town dislike most?",
+    "options": [
+     "The one with the better football team",
+     "The one across the Rhine",
+     "The next one along"
+    ],
+    "answer": 2,
+    "why": [
+     "A fair reason, but no match is needed. Being next door is enough.",
+     "The Rhine is his example for whole countries, France and Germany.",
+     "You do not hate someone on the other side of the planet. You hate your neighbour."
+    ],
+    "at": 2284.41,
+    "to": 2308.278
+   },
+   {
+    "style": "fun",
+    "q": "Somebody seems almost too normal and law-abiding. What does Jung's example make you wonder?",
+    "options": [
+     "What is being hidden",
+     "Where the halo is kept",
+     "How they lost their shadow"
+    ],
+    "answer": 0,
+    "why": [
+     "Seeing only one side of a person suggests there is a lot out of sight.",
+     "The halo effect is in this episode too, but it makes us trust people.",
+     "Nobody loses it. A spotless surface is a hint that it is well covered."
+    ],
+    "at": 1377.5,
+    "to": 1392.938
+   }
+  ],
+  "022": [
+   {
+    "style": "remember",
+    "q": "What does Jack's flat, high up in the sky, say about him?",
+    "options": [
+     "He has risen above his troubles",
+     "He is cut off from the ground",
+     "He is close to a spiritual goal"
+    ],
+    "answer": 1,
+    "why": [
+     "He is high up and still suffers. The height shows what he lacks.",
+     "The flat, the flights and the hotels all show a man with no roots, living in the abstract.",
+     "Jung does link Logos with spirit, but staying only up there makes people suffer."
+    ],
+    "at": 1144.94,
+    "to": 1167.552
+   },
+   {
+    "style": "remember",
+    "q": "In Marcus's reading, why does Tyler burn down Jack's flat?",
+    "options": [
+     "To free him of impersonal things",
+     "To punish him for being a fraud",
+     "To make him call Marla and ask for help"
+    ],
+    "answer": 0,
+    "why": [
+     "Fire stands for libido: Tyler brings energy in and burns what keeps Jack stuck.",
+     "It is Marla who shows Jack that he is a fraud.",
+     "He does call her first, but hangs up again. That is not why it burns."
+    ],
+    "at": 2389.67,
+    "to": 2401.84
+   },
+   {
+    "style": "remember",
+    "q": "What does Jack try to do while Tyler burns his hand?",
+    "options": [
+     "Fight Tyler with his free hand",
+     "Accept the pain, as he was taught",
+     "Escape into his icy cave"
+    ],
+    "answer": 2,
+    "why": [
+     "There is no fight here. Jack wants to be somewhere else.",
+     "That is what Tyler demands, and what Jack has avoided so far.",
+     "He tries to meditate the pain away. Tyler wants him to stay with it."
+    ],
+    "at": 3281.23,
+    "to": 3301.978
+   },
+   {
+    "style": "remember",
+    "q": "What does Marcus see in the flooded cellar of the old house?",
+    "options": [
+     "A sign that the house is dying",
+     "A picture of the unconscious",
+     "A place to wash off old guilt"
+    ],
+    "answer": 1,
+    "why": [
+     "The other way round: Marcus calls it a living house.",
+     "Under the earth and full of water: things vanish in it and suddenly appear again.",
+     "Guilt does trouble Jack, but the water here stands for something else."
+    ],
+    "at": 3373.24,
+    "to": 3391.255
+   },
+   {
+    "style": "remember",
+    "q": "Why does Marcus bring up Sleeping Beauty when he talks about Tyler?",
+    "options": [
+     "Shutting out evil stops her life",
+     "A kiss wakes her, as Marla wakes Jack",
+     "She escapes her parents by sleeping"
+    ],
+    "answer": 0,
+    "why": [
+     "Her parents keep the evil queen away, so a part is missing and she cannot develop. Jack lacks the bodily.",
+     "A lovely thought, but the episode speaks of the guest who was not invited.",
+     "Sleep is no escape here. It shows that she is trapped."
+    ],
+    "at": 2450.93,
+    "to": 2471.407
+   },
+   {
+    "style": "understand",
+    "q": "Why can Jack like in Tyler exactly what he hates in Marla?",
+    "options": [
+     "Tyler hides these traits from him",
+     "Marla has hurt him and Tyler has not",
+     "Love and hate share one energy"
+    ],
+    "answer": 2,
+    "why": [
+     "Tyler lies and steals quite openly, as Marla does.",
+     "Jack hates Marla from the start, because she plays the same trick as he does.",
+     "Libido itself is neutral. Both feelings show that these traits are charged for Jack."
+    ],
+    "at": 2328.12,
+    "to": 2340.54
+   },
+   {
+    "style": "understand",
+    "q": "Someone wants to individuate alone, in a cabin without visitors. What would this episode say?",
+    "options": [
+     "It takes other people too",
+     "It works if they write down dreams",
+     "It works once the pain is accepted"
+    ],
+    "answer": 0,
+    "why": [
+     "We meet what we do not see in ourselves in the people we love or hate.",
+     "Dreams do help, but the episode says you cannot do it sitting alone at home.",
+     "Pain is part of it, as with Jack, but Jack also needed Tyler and Marla."
+    ],
+    "at": 3075.11,
+    "to": 3096.221
+   },
+   {
+    "style": "understand",
+    "q": "Marcus calls Tyler the sugar around a medicine. What is the medicine?",
+    "options": [
+     "The truth about Jack's father",
+     "The Eros side Jack rejects",
+     "The pain of losing his home"
+    ],
+    "answer": 1,
+    "why": [
+     "The missing father explains the anger at authority. The sugar hides something else.",
+     "Coming from a man, Jack can swallow it. Coming from Marla, he spits it out.",
+     "The fire is one of Tyler's means, not what he is smuggling in."
+    ],
+    "at": 2232.67,
+    "to": 2255.107
+   },
+   {
+    "style": "understand",
+    "q": "Why is it Marla who stands beside Jack at the end, with Tyler gone?",
+    "options": [
+     "Tyler has given up his plan",
+     "She has become more like Tyler",
+     "Jack can now accept her"
+    ],
+    "answer": 2,
+    "why": [
+     "The buildings still fall. What has changed is Jack.",
+     "She was like Tyler from the start. Jack is the one who changed.",
+     "The old Jack and Tyler have become one new Jack, who can have a relationship."
+    ],
+    "at": 3688.41,
+    "to": 3708.627
+   },
+   {
+    "style": "understand",
+    "q": "A speaker walks in and everyone wants to be near them. Which word from the episode fits?",
+    "options": [
+     "Mana",
+     "Libido",
+     "Logos"
+    ],
+    "answer": 0,
+    "why": [
+     "Today we would say charisma. People are drawn to it without knowing why, as they are to Tyler.",
+     "Libido is the energy of the psyche in general, and neutral.",
+     "Logos separates and orders. It is what Jack has too much of."
+    ],
+    "at": 2760.39,
+    "to": 2785.242
+   },
+   {
+    "style": "fun",
+    "q": "True or false: Fight Club was a hit in the cinema from the start?",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 1,
+    "why": [
+     "You would think so today. At first hardly anybody wanted to see it.",
+     "It flopped in the cinema and only found its following on DVD."
+    ],
+    "at": 790.387,
+    "to": 812.422
+   },
+   {
+    "style": "fun",
+    "q": "Why is a penguin, of all animals, waiting in Jack's icy cave?",
+    "options": [
+     "It pairs for life",
+     "It took a wrong turn at the beach",
+     "It stands for cold thinking"
+    ],
+    "answer": 0,
+    "why": [
+     "Marcus reads it as the psyche showing Jack what he is looking for: a lasting partner.",
+     "Nothing in the psyche is there by accident, not even a penguin.",
+     "The cave is the cold intellect. The penguin is the way out of it."
+    ],
+    "at": 1773.52,
+    "to": 1797.261
+   },
+   {
+    "style": "fun",
+    "q": "To what did Jung compare libido, the psyche's energy, as Marcus tells it?",
+    "options": [
+     "Petrol",
+     "Money",
+     "Coffee"
+    ],
+    "answer": 1,
+    "why": [
+     "It does keep things moving, but the comparison is about free exchange.",
+     "You can spend it on anything, good or bad. In itself it is neutral.",
+     "It would explain the sleepless nights. Jung thought of something you can spend."
+    ],
+    "at": 145.52,
+    "to": 169.829
+   },
+   {
+    "style": "fun",
+    "q": "How much of the world do you see sharply at arm's length, in Marcus's example?",
+    "options": [
+     "About an open hand",
+     "All of it, with clean glasses",
+     "About a thumbnail"
+    ],
+    "answer": 2,
+    "why": [
+     "Even less than that. The brain fills in the rest so well that we do not notice.",
+     "Glasses will not help. The brain fills in almost everything around one small spot.",
+     "The rest is filled in by the brain, and consciousness is just as narrow."
+    ],
+    "at": 484.242,
+    "to": 493.881
+   },
+   {
+    "style": "fun",
+    "q": "Jack pictures his plane crashing. What is his unconscious telling him, seen as a dream?",
+    "options": [
+     "Come down to earth",
+     "Take the train next time",
+     "Your job will end badly"
+    ],
+    "answer": 0,
+    "why": [
+     "He lives far too high up, and the picture shows him which way to go.",
+     "Sensible, but the unconscious rarely gives travel advice.",
+     "The episode reads it as a direction for his life, not as a forecast."
+    ],
+    "at": 2989.56,
+    "to": 3011.632
+   }
+  ],
+  "052": [
+   {
+    "style": "remember",
+    "q": "What fills most of Jung's book about UFOs?",
+    "options": [
+     "Radar records and witness reports",
+     "Paintings and dreams",
+     "Arguments for and against aliens"
+    ],
+    "answer": 1,
+    "why": [
+     "Jung knew of them, but they are not what the book is mostly about.",
+     "Only a few pages ask whether UFOs are real. The rest looks at what people paint and dream.",
+     "That question gets only a few pages."
+    ],
+    "at": 1487.28,
+    "to": 1502.503
+   },
+   {
+    "style": "remember",
+    "q": "Humanity had always dreamt of flying. In Jung's example, what came first once machines could fly?",
+    "options": [
+     "The search for other worlds",
+     "The escape from a crowded earth",
+     "The bombing of cities"
+    ],
+    "answer": 2,
+    "why": [
+     "That is the hope the episode finds in science fiction.",
+     "The crowded earth is Jung's thought on why people look at the sky.",
+     "For Jung it shows how one-sided modern people are: very able, and cut off from their nature."
+    ],
+    "at": 503.111,
+    "to": 517.815
+   },
+   {
+    "style": "remember",
+    "q": "What do medieval pictures of things in the sky show that modern UFO pictures leave out?",
+    "options": [
+     "A person looking up at it",
+     "An angel carrying a message",
+     "A mandala that orders the scene"
+    ],
+    "answer": 0,
+    "why": [
+     "The modern picture shows the thing alone, with nobody there to experience it.",
+     "The episode names no angels. It is about who is watching.",
+     "The mandala explains why UFOs are round, not what the old pictures add."
+    ],
+    "at": 1548.43,
+    "to": 1572.298
+   },
+   {
+    "style": "remember",
+    "q": "What do the 36 stacked glass panels that Marcus remembers stand for?",
+    "options": [
+     "Art that brings order into chaos",
+     "Art as a window onto the unconscious",
+     "Art cut off from its setting"
+    ],
+    "answer": 2,
+    "why": [
+     "That would be a mandala. The glass panels show the opposite, something reduced.",
+     "Marcus says the glass is not a window at all.",
+     "The glass is no window and no table. It is removed, like a UFO painted with no one there."
+    ],
+    "at": 1592.91,
+    "to": 1617.406
+   },
+   {
+    "style": "remember",
+    "q": "What do the weather and a plant share with the psyche, as Marcus tells it?",
+    "options": [
+     "They swing between calm and chaos",
+     "They unfold without knowing it",
+     "They need the right season to change"
+    ],
+    "answer": 1,
+    "why": [
+     "Chaos does appear in this episode, but the comparison is about something else.",
+     "They do what they do, and in the same way the psyche unfolds by itself.",
+     "No season is mentioned. The change simply goes on."
+    ],
+    "at": 954.782,
+    "to": 971.978
+   },
+   {
+    "style": "understand",
+    "q": "A sober accountant who trusts only facts reports a UFO. What would Jung say, by this episode?",
+    "options": [
+     "His psyche needed a strong shock",
+     "His sober habits make him reliable",
+     "He secretly wished to see one"
+    ],
+    "answer": 0,
+    "why": [
+     "The more one-sided a person is, the stranger the thing that has to get their attention.",
+     "That is the usual argument. Jung turns it round.",
+     "It does not come from a wish. It makes up for what is missing."
+    ],
+    "at": 2007.01,
+    "to": 2031.683
+   },
+   {
+    "style": "understand",
+    "q": "\"Jung proved that UFOs exist,\" says a friend. What comes closest to this episode's answer?",
+    "options": [
+     "He proved they were animals instead",
+     "He asked why people see them now",
+     "He showed that nobody had seen anything"
+    ],
+    "answer": 1,
+    "why": [
+     "He wrote that they might as easily be animals, and proved nothing.",
+     "Whether they are real was secondary for him. He cared about what people experience.",
+     "He took the sightings seriously as experiences."
+    ],
+    "at": 326.779,
+    "to": 346.246
+   },
+   {
+    "style": "understand",
+    "q": "If UFOs come from the psyche, how can several people see the same one at once?",
+    "options": [
+     "Each one repeats the first one's story",
+     "They share one fear of being invaded",
+     "They share one projection"
+    ],
+    "answer": 2,
+    "why": [
+     "Rumours interested Jung too, but he speaks of a vision people have together.",
+     "The round shape answers a need for order, not a fear.",
+     "Jung saw a collective vision: many people with the same need see the same thing."
+    ],
+    "at": 912.876,
+    "to": 929.942
+   },
+   {
+    "style": "understand",
+    "q": "What do the troll under the bridge and the UFO have in common in this episode?",
+    "options": [
+     "Both show an inner need outside",
+     "Both warn people against new machines",
+     "Both are leftovers of medieval faith"
+    ],
+    "answer": 0,
+    "why": [
+     "The need stays the same. Each time gives it a shape that fits, today a technical one.",
+     "The UFO looks like technology, but neither of them is a warning.",
+     "The UFO is the modern expression, not a leftover."
+    ],
+    "at": 1400.76,
+    "to": 1421.147
+   },
+   {
+    "style": "understand",
+    "q": "Old traditions are losing their hold and new symbols are still unclear. Which idea of Jung's is this?",
+    "options": [
+     "The return of the shadow",
+     "The end of an Aion",
+     "The birth of a mandala"
+    ],
+    "answer": 1,
+    "why": [
+     "The shadow is what we put on other people. This is about a whole age.",
+     "An Aion lasts about 2,000 years. At its end the ground shifts under the old images.",
+     "The mandala is the symbol that appears in the chaos, not the change itself."
+    ],
+    "at": 666.916,
+    "to": 690.263
+   },
+   {
+    "style": "fun",
+    "q": "True or false: Jung wrote that UFOs could just as easily be animals?",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 0,
+    "why": [
+     "He saw no reliable evidence for machines, and decades later animal UFOs turned up in science fiction.",
+     "It sounds invented, but it is in the passage Marcus reads out."
+    ],
+    "at": 254.75,
+    "to": 278.729
+   },
+   {
+    "style": "fun",
+    "q": "What did the odd movements of UFOs remind Jung of, as Marcus tells it?",
+    "options": [
+     "Pilgrims on a sacred journey",
+     "Postmen who lost the address",
+     "Rather erratic tourists"
+    ],
+    "answer": 2,
+    "why": [
+     "Religion does come into this episode, but not into the way they fly.",
+     "Just as lost, perhaps, but Jung thought of people on holiday.",
+     "Marcus thinks of a novel he likes, where aliens stop by and take no notice of us."
+    ],
+    "at": 1716.81,
+    "to": 1737.585
+   },
+   {
+    "style": "fun",
+    "q": "Why did Marcus find Jung's worry about an overcrowded planet funny?",
+    "options": [
+     "Jung had already chosen a planet",
+     "Jung had five children himself",
+     "Jung had called space a mere fantasy"
+    ],
+    "answer": 1,
+    "why": [
+     "No moving plans are known. The joke is closer to home.",
+     "And at least 19 grandchildren in his lifetime, as Marcus adds.",
+     "He had not. Open space was where he thought people wished to escape to."
+    ],
+    "at": 1066.69,
+    "to": 1090.599
+   },
+   {
+    "style": "fun",
+    "q": "In a Soviet novel Marcus likes, what have the visiting aliens left on Earth?",
+    "options": [
+     "Litter, as after a picnic",
+     "Wise advice and a forwarding address",
+     "A new religion for modern people"
+    ],
+    "answer": 0,
+    "why": [
+     "The book is Roadside Picnic. The strange things they dropped seem like magic to us.",
+     "These visitors are not even interested in talking to us.",
+     "Jung's need for religion is in this episode, but these aliens bring no message."
+    ],
+    "at": 1752.58,
+    "to": 1787.493
+   },
+   {
+    "style": "fun",
+    "q": "True or false: Jung thought that modern people are no longer superstitious?",
+    "options": [
+     "True",
+     "False"
+    ],
+    "answer": 1,
+    "why": [
+     "We like to think so. For Jung the trolls only moved, from the forest into us.",
+     "The forest is just a forest now, but under a thin layer of civilisation the old ideas live on."
+    ],
+    "at": 1314.39,
+    "to": 1334.372
+   }
+  ]
+ }
+}

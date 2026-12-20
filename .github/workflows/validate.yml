@@ -1,6 +1,6 @@
 name: Validate content
 # The same validator the app repo runs before a release (tools/validate.py there; this is a copy).
-# It checks catalog.json, glossary.json, transcript-corrections.json and quotes.json when present,
+# It checks catalog.json, glossary.json, transcript-corrections.json, and quotes.json and quiz.json when present,
 # with the limits the app enforces, and every referenced episode against the feed. Exit 1 on any error.
 on:
   push:
@@ -9,6 +9,7 @@ on:
       - "glossary.json"
       - "transcript-corrections.json"
       - "quotes.json"
+      - "quiz.json"
       - "transcripts-delivered/**"
       - "tools/validate.py"
       - ".github/workflows/validate.yml"
@@ -18,6 +19,7 @@ on:
       - "glossary.json"
       - "transcript-corrections.json"
       - "quotes.json"
+      - "quiz.json"
       - "transcripts-delivered/**"
       - "tools/validate.py"
       - ".github/workflows/validate.yml"
