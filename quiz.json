@@ -21,16 +21,16 @@
    },
    {
     "style": "remember",
-    "q": "What did the people in both African valleys tell Jung about their neighbours?",
+    "q": "In Marcus's story, what do the people of each African valley say about the other?",
     "options": [
-     "That the others were horrible",
-     "That they shared the same ancestors",
+     "That the others are horrible",
+     "That they share the same ancestors",
      "That the valleys were once at war"
     ],
     "answer": 0,
     "why": [
-     "Each valley warned him about the other, and in the one he visited everybody was perfectly normal.",
-     "Neither side spoke of anything shared. Each saw only the bad in the other.",
+     "Each valley warns of the other, and in the one Jung visits everybody is perfectly normal.",
+     "Neither side speaks of anything shared. Each sees only the bad in the other.",
      "No old war comes up. The dark picture of the neighbours was a projection."
     ],
     "at": 2357.43,
@@ -195,13 +195,13 @@
     "options": [
      "Wrestling",
      "Spring cleaning",
-     "Dancing"
+     "Diplomacy"
     ],
     "answer": 2,
     "why": [
-     "Close, as judo is on the list. The aim is to bring together, though, not to pin down.",
+     "It can feel like a fight. The aim is to bring together, though, not to pin down.",
      "Tempting, but the shadow is not thrown out. It is brought home.",
-     "Diplomacy, dancing or judo: you move with the shadow instead of fighting it."
+     "You take the shadow seriously and negotiate with it, instead of fighting it."
     ],
     "at": 2804.31,
     "to": 2827.992
